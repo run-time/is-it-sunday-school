@@ -9,7 +9,7 @@ const Lesson = () => {
   return (
     <div className="text-m">
       <Link href={data.link} className="lesson">
-        Study the Lesson: {data.title}
+        Come Follow Me Lesson → {data.title}
       </Link>
     </div>
   );

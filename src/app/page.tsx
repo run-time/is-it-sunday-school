@@ -4,7 +4,7 @@ import Answer from "@/components/Answer";
 import ButtonNext from "@/components/ButtonNext";
 import ButtonLast from "@/components/ButtonLast";
 import Lesson from "@/components/Lesson";
-import ConferenceTalks from "@/components/ConferenceTalks";
+// import ConferenceTalks from "@/components/ConferenceTalks";
 // import NewComponent from "@/components/NewComponent";
 
 export default function Home() {
@@ -39,11 +39,11 @@ export default function Home() {
         <Lesson />
       </div>
     </div>
-    <div className="row justify-center">
+    {/* <div className="row justify-center">
       <div className="card">
         <ConferenceTalks />
       </div>
-    </div>
+    </div> */}
 
 
 

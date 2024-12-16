@@ -83,6 +83,9 @@ a {
 
 .lesson {
   color: #368dda;
+  background: transparent;
+  border: none;
+  cursor: pointer;
 }
 
 .light {

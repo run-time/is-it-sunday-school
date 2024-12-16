@@ -1,17 +1,25 @@
 "use client";
 
 import React from "react";
-import Link from "next/link";
 import { data } from "../app/state";
 
 const Lesson = () => {
+  function handleClick() {
+    var now = new Date().valueOf();
+    setTimeout(function () {
+        if (new Date().valueOf() - now > 100) return;
+        location.assign(data.link);
+    }, 25);
+    location.assign(data.glink);
+  }
+
 
   return (
     <div className="row justify-center">
       <div className="card">
-        <Link href={data.link} className="lesson text-m">
+        <button onClick={handleClick} className="lesson text-m">
           Come Follow Me Lesson → {data.title}
-        </Link>
+        </button>
       </div>
     </div>
   );

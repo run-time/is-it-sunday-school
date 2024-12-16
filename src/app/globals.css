@@ -124,6 +124,18 @@ a {
   font-weight: 100;
 }
 
+
+.reload-link {
+  padding: 12px 30px;
+  border-radius: 40px;
+}
+
+.reload-link:hover {
+  background-color: var(--foreground);
+  color: var(--background);
+}
+
+
 @media (prefers-color-scheme: dark) {
   html {
     color-scheme: dark;

@@ -22,23 +22,25 @@ const Answer = () => {
   const endWords = (data.daysUntilNextSunday === 0) ? 'is' : `it will be`;
   
   return (
-    <div>
-      <h1 className="text-xxxl">{(data.answer) ? 'YES' : 'NO'}</h1>
-      <div>
-        <br></br>
-        <br></br>
-      </div>
-      <div className="text-l">
-        <b>{data.nextSunday}</b>
-      </div>
-      <div>
-        <br></br>
-      </div>
-      <div className="text-m">
-        {startWords} <b>{middleWords}</b> {endWords} the <b>{data.position} Sunday</b> of the month
-      </div>
-      <div className="text-m">
-      <b>{data.room}</b> is the second hour of church
+    <div className="row justify-center">
+      <div className="card">
+        <h1 className="text-xxxl">{(data.answer) ? 'YES' : 'NO'}</h1>
+        <div>
+          <br></br>
+          <br></br>
+        </div>
+        <div className="text-l">
+          <b>{data.nextSunday}</b>
+        </div>
+        <div>
+          <br></br>
+        </div>
+        <div className="text-m">
+          {startWords} <b>{middleWords}</b> {endWords} the <b>{data.position} Sunday</b> of the month
+        </div>
+        <div className="text-m">
+        <b>{data.room}</b> is the second hour of church
+        </div>
       </div>
     </div>
   );

@@ -34,6 +34,7 @@ const Lesson = () => {
 
 
   return (
+    <>
     <div className="row justify-center">
       <div className="card">
         <button onClick={handleClick} className="lesson text-m">
@@ -41,6 +42,15 @@ const Lesson = () => {
         </button>
       </div>
     </div>
+    <div className="row justify-center">
+    <div className="card">
+        <a href={data.link}>link</a>
+      </div>
+      <div className="card">
+        <a href={data.glink}>glink</a>
+      </div>
+    </div>
+    </>
   );
 };
 

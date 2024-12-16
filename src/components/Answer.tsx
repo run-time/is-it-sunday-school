@@ -4,7 +4,7 @@ import React from "react";
 import { data } from "../app/state";
 
 const Answer = () => {
-  function getMiddleWords(d) {
+  function getMiddleWords(d:Number) {
     let ret = '';
     if (d === 0) {
       ret = 'today';

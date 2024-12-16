@@ -19,7 +19,7 @@ const Header = () => {
         <ButtonLast onClick={handleLastClick} />
       </div>
       <div className="card text-l">
-        <a href="https://isitsundayschool.com" className="reload-link">isitsundayschool.com</a>
+        <a href="https://isitsundayschool.com" className="reload-link"><span className="w-odd">is</span><span className="w-even">it</span><span className="w-odd">sunday</span><span className="w-even">school</span><span className="w-odd">.com</span></a>
       </div>
       <div className="card text-m">
         <ButtonNext onClick={handleNextClick} />

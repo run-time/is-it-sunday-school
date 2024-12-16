@@ -1,12 +1,16 @@
 :root {
   --background: #ffffff;
+  --background-light: #afafaf;
   --foreground: #171717;
+  --foreground-light: #a0a0a0;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #ffffff;
+    --background-light: #afafaf;
+    --foreground: #171717;
+    --foreground-light: #808080;
   }
 }
 
@@ -129,10 +133,22 @@ a {
   padding: 12px 30px;
   border-radius: 40px;
 }
+.reload-link > .w-odd {
+  color: var(--foreground);
+}
+.reload-link > .w-even {
+  color: var(--foreground-light);
+}
 
 .reload-link:hover {
   background-color: var(--foreground);
   color: var(--background);
+}
+.reload-link:hover > .w-odd {
+  color: var(--background);
+}
+.reload-link:hover > .w-even {
+  color: var(--background-light);
 }
 
 

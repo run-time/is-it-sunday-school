@@ -5,12 +5,31 @@ import { data } from "../app/state";
 
 const Lesson = () => {
   function handleClick() {
+
+    console.log('click');
     var now = new Date().valueOf();
     setTimeout(function () {
-        if (new Date().valueOf() - now > 100) return;
+      if (new Date().valueOf() - now > 400) {
+        return;
+      } else {
         location.assign(data.link);
-    }, 25);
+      }
+    }, 200);
     location.assign(data.glink);
+
+    // try {
+    //   console.log('try');
+    //   location.assign(data.glink);
+    // } catch (error) {
+    //   console.log('catch');
+    //   if (error instanceof Error) {
+    //     console.error(error.message); // Safe to access properties of Error
+    //   } else {
+    //     console.error("An unknown error occurred.");
+    //   }
+    // } finally {
+    //   console.log('finally');
+    // }
   }
 
 

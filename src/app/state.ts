@@ -25,6 +25,7 @@ export type DBType = {
     position: string;
     title?: string;
     link?: string;
+    glink?: string;
     talks?: Array<string>;
   };
 };
@@ -131,6 +132,10 @@ export const DB: DBType = {
   "2025-12-28": { date: "December 28, 2025", position: "fourth" },
 };
 
+function getGospelLink(url:string) {
+  return url.split('https://www.churchofjesuschrist.org/').join('gospellibrary://');
+}
+
 function keyDate(value: string | number | Date): string {
   const today = new Date(value);
   const year = today.getFullYear();
@@ -189,6 +194,7 @@ function getTodayAndNextSunday() {
     room: calcRoom,
     title: DB[nextKey].title || "Dave Alger",
     link: DB[nextKey].link || "https://davealger.com",
+    glink: (DB[nextKey].link) ? getGospelLink(DB[nextKey].link) : "https://davealger.com",
     talks: DB[nextKey].talks || ["https://youtu.be/Bm7DMB4ZbGg"]
   }
 }

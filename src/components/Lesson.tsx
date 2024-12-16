@@ -5,6 +5,7 @@ import { data } from "../app/state";
 
 const Lesson = () => {
   function handleClick() {
+
     console.log('click');
     var now = new Date().valueOf();
     setTimeout(function () {
@@ -29,7 +30,6 @@ const Lesson = () => {
     // } finally {
     //   console.log('finally');
     // }
-    
   }
 
 

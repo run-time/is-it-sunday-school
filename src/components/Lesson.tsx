@@ -7,10 +7,12 @@ import { data } from "../app/state";
 const Lesson = () => {
 
   return (
-    <div className="text-m">
-      <Link href={data.link} className="lesson">
-        Come Follow Me Lesson → {data.title}
-      </Link>
+    <div className="row justify-center">
+      <div className="card">
+        <Link href={data.link} className="lesson text-m">
+          Come Follow Me Lesson → {data.title}
+        </Link>
+      </div>
     </div>
   );
 };

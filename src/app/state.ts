@@ -25,6 +25,7 @@ export type DBType = {
     position: string;
     title?: string;
     link?: string;
+    desc?: string;
     glink?: string;
     talks?: Array<string>;
   };
@@ -36,6 +37,7 @@ export const DB: DBType = {
     position: "first",
     title: "Ether 12–15",
     link: "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/48",
+    desc: "By Faith All Things Are Fulfilled",
     talks: ["https://youtu.be/Bm7DMB4ZbGg"],
   },
   "2024-12-08": {
@@ -43,6 +45,7 @@ export const DB: DBType = {
     position: "second",
     title: "Moroni 1–6",
     link: "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/49",
+    desc: "To Keep Them in the Right Way",
     talks: ["https://youtu.be/Bm7DMB4ZbGg"],
   },
   "2024-12-15": {
@@ -50,6 +53,7 @@ export const DB: DBType = {
     position: "third",
     title: "Moroni 7–9",
     link: "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/50",
+    desc: "May Christ Lift Thee Up",
     talks: ["https://youtu.be/Bm7DMB4ZbGg"],
   },
   "2024-12-22": {
@@ -57,6 +61,7 @@ export const DB: DBType = {
     position: "fourth",
     title: "Moroni 10",
     link: "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/51",
+    desc: "Come unto Christ, and Be Perfected in Him",
     talks: ["https://youtu.be/Bm7DMB4ZbGg"],
   },
   "2024-12-29": {
@@ -64,6 +69,7 @@ export const DB: DBType = {
     position: "fifth",
     title: "Christmas",
     link: "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/52",
+    desc: "He Shall Come into the World to Redeem His People",
     talks: ["https://youtu.be/Bm7DMB4ZbGg"],
   },
   "2025-01-05": {
@@ -71,6 +77,7 @@ export const DB: DBType = {
     position: "first",
     title: "The Restoration of the Fulness of the Gospel of Jesus Christ",
     link: "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/01-the-restoration",
+    desc: "The Promised Restoration Goes Forward",
     talks: ["https://youtu.be/Bm7DMB4ZbGg"],
   },
   "2025-01-12": {
@@ -78,6 +85,7 @@ export const DB: DBType = {
     position: "second",
     title: "Doctrine and Covenants 1",
     link: "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/02-doctrine-and-covenants-1",
+    desc: "Hearken, O Ye People",
     talks: ["https://youtu.be/Bm7DMB4ZbGg"],
   },
   "2025-01-19": { date: "January 19, 2025", position: "third" },
@@ -194,6 +202,7 @@ function getTodayAndNextSunday() {
     room: calcRoom,
     title: DB[nextKey].title || "Dave Alger",
     link: DB[nextKey].link || "https://davealger.com",
+    desc: DB[nextKey].desc || "Faith in Every Footstep",
     glink: (DB[nextKey].link) ? getGospelLink(DB[nextKey].link) : "https://davealger.com",
     talks: DB[nextKey].talks || ["https://youtu.be/Bm7DMB4ZbGg"]
   }

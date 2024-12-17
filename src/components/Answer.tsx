@@ -17,9 +17,15 @@ const Answer = () => {
     return ret;
   }
 
+  function getIsWill(d:Number) {
+    const ret = (d === 0) ? 'is' : 'will be';
+    return ret;
+  }
+
   const startWords = (data.daysUntilNextSunday === 0) ? '' : 'in';
   const middleWords = getMiddleWords(data.daysUntilNextSunday);
   const endWords = (data.daysUntilNextSunday === 0) ? 'is' : `it will be`;
+  const iswill = getIsWill(data.daysUntilNextSunday);
   
   return (
     <div className="row justify-center">
@@ -36,10 +42,7 @@ const Answer = () => {
           <br></br>
         </div>
         <div className="text-m">
-          {startWords} <b>{middleWords}</b> {endWords} the <b>{data.position} Sunday</b> of the month
-        </div>
-        <div className="text-m">
-        <b>{data.room}</b> is the second hour of church
+          {startWords} <b>{middleWords}</b> {endWords} the <b>{data.position} Sunday</b> of the month and the second hour {iswill} <b>{data.room}</b>
         </div>
       </div>
     </div>

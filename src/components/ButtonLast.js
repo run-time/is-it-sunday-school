@@ -1,15 +1,17 @@
 "use client";
 
 import React from "react";
+import { useAppDispatch } from "../state/AppStore";
 
-interface ButtonLastProps {
-  onClick: () => void;
-}
+const ButtonLast = () => {
+  const dispatch = useAppDispatch();
+  const handleClick = () => {
+    dispatch({ type: "LAST_WEEK" });
+  }
 
-const ButtonLast: React.FC<ButtonLastProps> = ({ onClick }) => {
   return (
     <div className="btn-container">
-      <a id="link-last" href="#" className="btn-content" onClick={onClick}>
+      <a id="link-last" href="#" className="btn-content" onClick={handleClick}>
         <span className="icon-arrow-last">
           <svg width="66px" height="43px" viewBox="0 0 66 43" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlnsXlink="http://www.w3.org/1999/xlink">
             <g id="arrow-last" stroke="none" strokeWidth="1" fill="none" fillRule="evenodd">

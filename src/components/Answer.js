@@ -1,13 +1,13 @@
 "use client";
 
 import React from "react";
-import { data, useAppState } from "@/state/AppStore";
+import { useAppState } from "@/state/AppStore";
 
 const Answer = () => {
   const state = useAppState();
-  console.log(state);
+  const data = {...state.data};
 
-  function getMiddleWords(d:Number) {
+  function getMiddleWords(d) {
     let ret = '';
     if (d === 0) {
       ret = 'today';
@@ -20,7 +20,7 @@ const Answer = () => {
     return ret;
   }
 
-  function getIsWill(d:Number) {
+  function getIsWill(d) {
     const ret = (d === 0) ? 'is' : 'will be';
     return ret;
   }

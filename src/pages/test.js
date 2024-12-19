@@ -1,10 +1,12 @@
 "use client";
 
 import React from "react";
-import AppComponent from "@/components/AppComponent";
+import NewComponent from "@/components/NewComponent";
 
 export default function Test() {
   return (
-    <AppComponent />
+    <NewComponent />
   );
 }
+
+

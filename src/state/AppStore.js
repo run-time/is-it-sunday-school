@@ -1,14 +1,10 @@
-import React, { ReactNode }  from "react";
-import { data, appInitialState, appReducer } from "./AppReducer";
+import React from "react";
+import { appInitialState, appReducer } from "./AppReducer";
 
 const AppStateContext = React.createContext(appInitialState);
 const AppDispatchContext = React.createContext(appReducer);
 
-interface AppProviderProps {
-  children: ReactNode; 
-}
-
-const AppProvider: React.FC<AppProviderProps> = ({ children }) => {
+const AppProvider = ({ children }) => {
   const [state, dispatch] = React.useReducer(appReducer, appInitialState);
   return (
     <AppStateContext.Provider value={state}>
@@ -35,4 +31,4 @@ function useAppDispatch() {
   return context;
 }
 
-export { AppProvider, useAppState, useAppDispatch, data };
+export { AppProvider, useAppState, useAppDispatch };

@@ -1,11 +1,11 @@
 "use client";
 
 import React from "react";
-import NewComponent from "@/components/NewComponent";
+import ListAllSundays from "@/components/ListAllSundays";
 
 export default function List() {
   return (
-    <NewComponent />
+    <ListAllSundays />
   );
 }
 

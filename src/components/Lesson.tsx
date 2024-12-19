@@ -1,9 +1,12 @@
 "use client";
 
 import React from "react";
-import { data } from "../app/state";
+import { data, useAppState } from "@/state/AppStore";
 
 const Lesson = () => {
+  const state = useAppState();
+  console.log(state);
+  
   return (
     <div className="row justify-center">
       <div className="card">

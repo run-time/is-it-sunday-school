@@ -1,9 +1,12 @@
 "use client";
 
 import React from "react";
-import { data } from "../app/state";
+import { data, useAppState } from "@/state/AppStore";
 
 const Answer = () => {
+  const state = useAppState();
+  console.log(state);
+
   function getMiddleWords(d:Number) {
     let ret = '';
     if (d === 0) {

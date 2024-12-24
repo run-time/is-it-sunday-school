@@ -18,7 +18,7 @@ const Header = () => {
         <ButtonLast />
       </div>}
       <div className="card text-l">
-        <a href="https://isitsundayschool.com"><DisplayDate /></a>
+        <DisplayDate />
       </div>
       {!hideNextButton && <div className="card text-m">
         <ButtonNext />

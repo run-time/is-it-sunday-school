@@ -6,26 +6,26 @@ const appInitialState = {
 };
 
 const appReducer = (state, action) => {
-  console.log("ACTION");
-  console.log(action);
+  // console.log("ACTION");
+  // console.log(action);
 
   let change = { ...state };
 
   switch (action.type) {
     case "INITIAL_LOAD": {
-      console.log("INITIAL_LOAD");
+      // console.log("INITIAL_LOAD");
       const values = getPageValues(action.payload.key);
       change = { ...state, ...values };
       break;
     }
     case "NEXT_WEEK": {
-      console.log("NEXT_WEEK");
+      // console.log("NEXT_WEEK");
       const values = getPageValues(state.nextKey);
       change = { ...state, ...values };
       break;
     }
     case "LAST_WEEK": {
-      console.log("LAST_WEEK");
+      // console.log("LAST_WEEK");
       const values = getPageValues(state.prevKey);
       change = { ...state, ...values };
       break;
@@ -35,11 +35,11 @@ const appReducer = (state, action) => {
     }
   }
 
-  console.log("BEFORE");
-  console.log({ ...state });
-  console.log("AFTER");
-  console.log({ ...change });
-  console.log("====================");
+  // console.log("BEFORE");
+  // console.log({ ...state });
+  // console.log("AFTER");
+  // console.log({ ...change });
+  // console.log("====================");
 
   return { ...change };
 };

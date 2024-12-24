@@ -1,3 +1,8 @@
+/*
+lesson scraper from url -- https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025
+console.log(`"lesson": { "title": "${document.querySelector('.scripture-ref').innerText}", "description": "${document.querySelector('.title-number').innerText.split('“')[1].split('”')[0]}", "link": "${window.location.href}" }`);
+*/
+
 import DB from './data.json' assert { type: 'json' };
 
 const keyDate = (value) => {

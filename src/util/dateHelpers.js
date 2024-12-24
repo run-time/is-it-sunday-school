@@ -72,7 +72,7 @@ const getSundayOffset = () => {
 }
 
 function getIsCurrentWeek(sundayDate) {
-  const givenSunday = new Date(`${sundayDate} 0:00`);
+  const givenSunday = new Date(`${sundayDate}`);
   const today = new Date();
   
   givenSunday.setHours(0, 0, 0, 0);
@@ -120,18 +120,21 @@ function getNextSunday() {
 }
 
 const getPageValues = (key) => {
-  const dKey = new Date(`${key} 0:00`);
+  const dKey = new Date(`${key}`);
+  dKey.setHours(0, 0, 0, 0);
+  dKey.setDate(dKey.getDate() + 1);
+
   const { prevKey, dateKey, nextKey } = getKeys(dKey);
 
   const isCurrentWeek = getIsCurrentWeek(dateKey);
 
-  const sundayDisplay = DB[dateKey]?.date || 'unknown';
-  const sundayWeekCount = DB[dateKey]?.sundayWeekCount || 'unknown';
+  const sundayDisplay = DB[dateKey].date;
+  const sundayWeekCount = DB[dateKey].sundayWeekCount;
   const isSundaySchool = getSundayAnswer(sundayWeekCount);
   const sundayClassroom = getSundayClassroom(sundayWeekCount);
   const sundayOffset = getSundayOffset();
-  const lesson = { ...DB[dateKey]?.lesson || {} };
-  const talks = { ...DB[dateKey]?.talks || [] };
+  const lesson = { ...DB[dateKey].lesson };
+  const talks = { ...DB[dateKey].talks };
  
   return {
     isCurrentWeek,

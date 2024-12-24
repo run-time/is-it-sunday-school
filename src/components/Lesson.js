@@ -5,7 +5,7 @@ import { useAppState } from "@/state/AppStore";
 
 const Lesson = () => {
   const state = useAppState();
-  const data = {...state.data};
+  const {title, description, link} = state?.lesson || { title: '', description: '', link: '' };
   
   return (
     <div className="row justify-center">
@@ -14,8 +14,8 @@ const Lesson = () => {
           <div className="container-title">Come Follow Me Lesson</div>
           <div className="container-body">
             <span className="container-value">
-              <a href={data.link} target="_blank" rel="noopener noreferrer" >
-                {data.title} - <i>{data.desc}</i>
+              <a href={link} target="_blank" rel="noopener noreferrer" >
+                {title} - <i>{description}</i>
               </a>
             </span>
           </div>

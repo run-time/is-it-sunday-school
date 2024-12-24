@@ -2,21 +2,27 @@
 
 import React from "react";
 
+import DisplayDate from "./DisplayDate";
 import ButtonNext from "@/components/ButtonNext";
 import ButtonLast from "@/components/ButtonLast";
+import { useAppState } from "@/state/AppStore";
 
 const Header = () => {
+  const state = useAppState();
+  const hideLastButton = state.dateKey === state.minSunday;
+  const hideNextButton = state.dateKey === state.maxSunday;
+
   return (
     <div className="row justify-center">
-      <div className="card text-m">
+      {!hideLastButton && <div className="card text-m">
         <ButtonLast />
-      </div>
+      </div>}
       <div className="card text-l">
-        <a href="https://isitsundayschool.com" className="reload-link"><span className="w-odd">is</span><span className="w-even">it</span><span className="w-odd">sunday</span><span className="w-even">school</span><span className="w-odd">.com</span></a>
+        <a href="https://isitsundayschool.com"><DisplayDate /></a>
       </div>
-      <div className="card text-m">
+      {!hideNextButton && <div className="card text-m">
         <ButtonNext />
-      </div>
+      </div>}
     </div>
   );
 };

@@ -1,3 +1,5 @@
+import DB from './data.json' assert { type: 'json' };
+
 const keyDate = (value) => {
   const today = new Date(value);
   const year = today.getFullYear();
@@ -7,7 +9,7 @@ const keyDate = (value) => {
 }
 
 const getKeys = (current) => {
-  // takes in a date object and returns an array of 3 date keys [lastWeek, currentWeek, nextWeek]
+  // takes in a date object and returns an array of 3 date keys {prevKey, dateKey, nextKey}
   let currentSunday = new Date(current);
 
   let previousSunday = new Date(current);
@@ -16,37 +18,21 @@ const getKeys = (current) => {
   let futureSunday = new Date(current);
   futureSunday.setDate(currentSunday.getDate() + 7);
 
-  const lastWeek = keyDate(previousSunday);
-  const currentWeek = keyDate(currentSunday);
-  const nextWeek = keyDate(futureSunday);
+  const prevKey = keyDate(previousSunday);
+  const dateKey = keyDate(currentSunday);
+  const nextKey = keyDate(futureSunday);
 
   return {
-    lastWeek,
-    currentWeek,
-    nextWeek,
+    prevKey,
+    dateKey,
+    nextKey,
   }
 }
 
-const getTodayAndNextSunday = (DB) => {
-  // get info about today
-  const today = new Date();
-  const dayOfWeek = today.getDay(); // 0 for Sunday, 1 for Monday, etc.
-  const daysUntilNextSunday = 7 - dayOfWeek;
-  let nextSunday = new Date(today);
-  nextSunday.setDate(today.getDate() + daysUntilNextSunday);
-
-  const currentWeek = keyDate(nextSunday);
-
-  const todayFormatted = nextSunday.toLocaleDateString('en-US', { weekday: 'long' });
-  const todayAnswer = (
-    todayFormatted === "Sunday" && 
-    (DB[currentWeek].position === "first" || DB[currentWeek].position === "third")
-  );
-
-  
+const getSundayClassroom = (weekCount) => {
   let calcRoom = "unknown";
   
-  switch(DB[currentWeek].position) {
+  switch(weekCount) {
     case "first":
       calcRoom = "Sunday School";
       break;
@@ -65,19 +51,70 @@ const getTodayAndNextSunday = (DB) => {
     default:
       // error - there can't be more than 5 sundays in a month
   }
+
+  return calcRoom;
+}
+
+const getSundayAnswer = (weekCount) => {
+  return weekCount === "first" || weekCount === "third";
+}
+
+const getSundayOffset = () => {
+  const today = new Date();
+  const dayOfWeek = today.getDay(); // 0 for Sunday, 1 for Monday, etc.
+  const sundayOffset = 7 - dayOfWeek;
+  return sundayOffset;
+}
+
+function getIsCurrentWeek(sundayDate) {
+  const givenSunday = new Date(`${sundayDate} 0:00`);
+  const today = new Date();
   
+  givenSunday.setHours(0, 0, 0, 0);
+  today.setHours(0, 0, 0, 0);
+
+  const dayDiff = (givenSunday - today) / (1000 * 60 * 60 * 24);
+
+  // says if it occurs in the 'past', the 'future', or 'current' week
+  let when = 'unknown';
+  if (dayDiff >= 0 && dayDiff <= 6) {
+    when = 'current';
+  } else if (dayDiff < 0) {
+    when = 'past';
+  } else if (dayDiff > 6) {
+    when = 'future';
+  }
+
+  return when;
+}
+
+const getPageValues = (key) => {
+  const dKey = new Date(`${key} 0:00`);
+  const { prevKey, dateKey, nextKey } = getKeys(dKey);
+
+  const isCurrentWeek = getIsCurrentWeek(dateKey);
+
+  const sundayDisplay = DB[dateKey].date;
+  const sundayWeekCount = DB[dateKey].sundayWeekCount;
+  const isSundaySchool = getSundayAnswer(sundayWeekCount);
+  const sundayClassroom = getSundayClassroom(sundayWeekCount);
+  const sundayOffset = getSundayOffset();
+  const lesson = { ...DB[dateKey].lesson };
+  const talks = { ...DB[dateKey].talks };
+ 
   return {
-    answer: todayAnswer,
-    daysUntilNextSunday: daysUntilNextSunday,
-    today: todayFormatted,
-    nextSunday: DB[currentWeek].date,
-    position: DB[currentWeek].position,
-    room: calcRoom,
-    title: DB[currentWeek].title || "Dave Alger",
-    link: DB[currentWeek].link || "https://davealger.com",
-    desc: DB[currentWeek].desc || "Faith in Every Footstep",
-    talks: DB[currentWeek].talks || ["https://youtu.be/Bm7DMB4ZbGg"]
+    isCurrentWeek,
+    prevKey,
+    nextKey,
+    dateKey,
+    sundayDisplay,
+    isSundaySchool,
+    sundayOffset,
+    sundayWeekCount,
+    sundayClassroom,
+    lesson,
+    talks
   }
 }
 
-export { keyDate, getKeys, getTodayAndNextSunday };
+export { getPageValues };

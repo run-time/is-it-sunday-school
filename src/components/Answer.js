@@ -5,48 +5,65 @@ import { useAppState } from "@/state/AppStore";
 
 const Answer = () => {
   const state = useAppState();
-  const data = {...state.data};
 
-  function getMiddleWords(d) {
-    let ret = '';
-    if (d === 0) {
-      ret = 'today';
-    } else if (d === 1) {
-      ret = 'tomorrow';
-    } else {
-      ret = `${d} days`;
+  const PastAnswer = () => {
+    return (
+      <div className="text-m">
+        was the <b>{state.sundayWeekCount} Sunday</b> of the month and the second hour was <b>{state.sundayClassroom}</b>
+      </div>
+    );
+  }
+
+  const FutureAnswer = () => {
+    return (
+      <div className="text-m">
+        will be the <b>{state.sundayWeekCount} Sunday</b> of the month and the second hour will be <b>{state.sundayClassroom}</b>
+      </div>
+    );
+  }
+
+  const CurrentAnswer = () => {
+    function getMiddleWords(d) {
+      let ret = '';
+      if (d === 0) {
+        ret = 'today';
+      } else if (d === 1) {
+        ret = 'tomorrow';
+      } else {
+        ret = `${d} days`;
+      }
+  
+      return ret;
     }
+  
+    function getIsWill(d) {
+      const ret = (d === 0) ? 'is' : 'will be';
+      return ret;
+    }
+  
+    const startWords = (state.sundayOffset === 0) ? '' : 'in';
+    const middleWords = getMiddleWords(state.sundayOffset);
+    const endWords = (state.sundayOffset === 0) ? 'is' : `it will be`;
+    const iswill = getIsWill(state.sundayOffset);
 
-    return ret;
+    return (
+      <div className="text-m">
+        {startWords} <b>{middleWords}</b> {endWords} the <b>{state.sundayWeekCount} Sunday</b> of the month and the second hour {iswill} <b>{state.sundayClassroom}</b>
+      </div>
+    );
   }
-
-  function getIsWill(d) {
-    const ret = (d === 0) ? 'is' : 'will be';
-    return ret;
-  }
-
-  const startWords = (data.daysUntilNextSunday === 0) ? '' : 'in';
-  const middleWords = getMiddleWords(data.daysUntilNextSunday);
-  const endWords = (data.daysUntilNextSunday === 0) ? 'is' : `it will be`;
-  const iswill = getIsWill(data.daysUntilNextSunday);
   
   return (
     <div className="row justify-center">
       <div className="card">
-        <h1 className="text-xxxl">{(data.answer) ? 'YES' : 'NO'}</h1>
+        <h1 className="text-xxxl">{(state.isSundaySchool) ? 'YES' : 'NO'}</h1>
         <div>
           <br></br>
           <br></br>
         </div>
-        <div className="text-l">
-          <b>{data.nextSunday}</b>
-        </div>
-        <div>
-          <br></br>
-        </div>
-        <div className="text-m">
-          {startWords} <b>{middleWords}</b> {endWords} the <b>{data.position} Sunday</b> of the month and the second hour {iswill} <b>{data.room}</b>
-        </div>
+        { state.isCurrentWeek === 'current' && <CurrentAnswer /> }
+        { state.isCurrentWeek === 'future' && <FutureAnswer /> }
+        { state.isCurrentWeek === 'past' && <PastAnswer /> }
       </div>
     </div>
   );

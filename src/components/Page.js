@@ -1,16 +1,23 @@
 "use client";
 
-import React from "react";
-
+import React, { useEffect } from "react";
+import { useAppDispatch } from "@/state/AppStore";
 import Header from "@/components/Header";
 import Answer from "@/components/Answer";
 import Lesson from "@/components/Lesson";
-// import ConferenceTalks from "@/components/ConferenceTalks";
-// import NewComponent from "@/components/NewComponent";
+
+
 
 const Page = () => {
+
+  const dispatch = useAppDispatch();
+
+  useEffect(() => {  
+    dispatch({ type: "INITIAL_LOAD", payload: { key: "2024-12-29" } });
+  }, []);
+
+
   return (
-    
       <div className="page">
         <Header />
         <Answer />

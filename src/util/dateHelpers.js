@@ -93,19 +93,45 @@ function getIsCurrentWeek(sundayDate) {
   return when;
 }
 
+function getNextSunday() {
+  function formatDateToString(date) {
+    const year = date.getFullYear();
+    const month = String(date.getMonth() + 1).padStart(2, '0');
+    const day = String(date.getDate()).padStart(2, '0');
+    return `${year}-${month}-${day}`;
+  }
+
+  const today = new Date();
+  const dayOfWeek = today.getDay();
+
+  // If today is Sunday, return today's date
+  if (dayOfWeek === 0) {
+    return today;
+  }
+
+  // Calculate the days until next Sunday
+  const daysUntilNextSunday = 7 - dayOfWeek;
+  // Create a new date for the next Sunday
+  const nextSunday = new Date(today);
+  nextSunday.setDate(today.getDate() + daysUntilNextSunday);
+
+  // Return the next Sunday date
+  return formatDateToString(nextSunday);
+}
+
 const getPageValues = (key) => {
   const dKey = new Date(`${key} 0:00`);
   const { prevKey, dateKey, nextKey } = getKeys(dKey);
 
   const isCurrentWeek = getIsCurrentWeek(dateKey);
 
-  const sundayDisplay = DB[dateKey].date;
-  const sundayWeekCount = DB[dateKey].sundayWeekCount;
+  const sundayDisplay = DB[dateKey]?.date || 'unknown';
+  const sundayWeekCount = DB[dateKey]?.sundayWeekCount || 'unknown';
   const isSundaySchool = getSundayAnswer(sundayWeekCount);
   const sundayClassroom = getSundayClassroom(sundayWeekCount);
   const sundayOffset = getSundayOffset();
-  const lesson = { ...DB[dateKey].lesson };
-  const talks = { ...DB[dateKey].talks };
+  const lesson = { ...DB[dateKey]?.lesson || {} };
+  const talks = { ...DB[dateKey]?.talks || [] };
  
   return {
     isCurrentWeek,
@@ -122,4 +148,4 @@ const getPageValues = (key) => {
   }
 }
 
-export { getPageValues };
+export { getPageValues, getNextSunday };

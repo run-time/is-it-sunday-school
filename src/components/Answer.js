@@ -4,12 +4,19 @@ import React from "react";
 import { useAppState } from "@/state/AppStore";
 
 const Answer = () => {
+  function capFirst(str) {
+    const ret = str?.charAt(0).toUpperCase() + str?.slice(1) || '';
+    return ret;
+  }
+
   const state = useAppState();
+  const position = capFirst(state.sundayWeekCount);
+
 
   const PastAnswer = () => {
     return (
       <div className="text-m">
-        was the <b>{state.sundayWeekCount} Sunday</b> of the month and the second hour was <b>{state.sundayClassroom}</b>
+        <b>{position} Sunday</b> was <b>{state.sundayClassroom}</b>
       </div>
     );
   }
@@ -17,7 +24,7 @@ const Answer = () => {
   const FutureAnswer = () => {
     return (
       <div className="text-m">
-        will be the <b>{state.sundayWeekCount} Sunday</b> of the month and the second hour will be <b>{state.sundayClassroom}</b>
+        <b>{position} Sunday</b> will be <b>{state.sundayClassroom}</b>
       </div>
     );
   }
@@ -48,7 +55,7 @@ const Answer = () => {
 
     return (
       <div className="text-m">
-        {startWords} <b>{middleWords}</b> {endWords} the <b>{state.sundayWeekCount} Sunday</b> of the month and the second hour {iswill} <b>{state.sundayClassroom}</b>
+        {startWords} <b>{middleWords}</b> {endWords} the <b>{position} Sunday</b> of the month and the second hour {iswill} <b>{state.sundayClassroom}</b>
       </div>
     );
   }

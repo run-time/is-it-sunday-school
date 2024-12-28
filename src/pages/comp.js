@@ -1,14 +1,20 @@
 "use client";
 import "../app/globals.css";
 import React from "react";
-// import NewComponent from "@/components/NewComponent";
-import DisplayDate from "@/components/DisplayDate"
-// import Header from "@/components/Header";
+import { getNextSunday, getPageValues } from "@/util/dateHelpers";
+
+import ConferenceTalks from "@/components/ConferenceTalks";
 
 export default function Comp() {
+  const calcNextSunday = getNextSunday();
+  console.log(calcNextSunday);
+
+  const state = getPageValues(calcNextSunday);
+  console.log(state);
+
   return (
-    <div className="component-design">
-      <DisplayDate />
-    </div>
+      <div className="component-design">
+        <ConferenceTalks />
+      </div>
   );
 }

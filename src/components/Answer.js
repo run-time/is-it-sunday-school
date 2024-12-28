@@ -33,9 +33,9 @@ const Answer = () => {
     function getMiddleWords(d) {
       let ret = '';
       if (d === 0) {
-        ret = 'today';
+        ret = 'Today';
       } else if (d === 1) {
-        ret = 'tomorrow';
+        ret = 'Tomorrow';
       } else {
         ret = `${d} days`;
       }
@@ -48,7 +48,7 @@ const Answer = () => {
       return ret;
     }
   
-    const startWords = (state.sundayOffset === 0) ? '' : 'in';
+    const startWords = (state.sundayOffset <= 1) ? '' : 'in';
     const middleWords = getMiddleWords(state.sundayOffset);
     const endWords = (state.sundayOffset === 0) ? 'is' : `it will be`;
     const iswill = getIsWill(state.sundayOffset);

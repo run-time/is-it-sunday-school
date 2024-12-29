@@ -15,6 +15,13 @@ const appReducer = (state, action) => {
     case "INITIAL_LOAD": {
       // console.log("INITIAL_LOAD");
       const values = getPageValues(action.payload.key);
+
+      // if there are no values, then the PAGE is broken
+      if (!values) {
+        console.error("ERROR: No values returned from getPageValues");
+        break;
+      }
+
       change = { ...state, ...values };
       break;
     }

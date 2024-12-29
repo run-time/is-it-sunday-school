@@ -72,13 +72,19 @@ const getSundayOffset = () => {
 }
 
 function getIsCurrentWeek(sundayDate) {
-  const givenSunday = new Date(`${sundayDate}`);
+  // Parse the date string and create a date in UTC
+  const [year, month, day] = sundayDate.split('-').map(Number);
+  const givenSunday = new Date(Date.UTC(year, month - 1, day));
+
+  // Adjust the date to the local timezone
+  const localGivenSunday = new Date(givenSunday.getTime() + givenSunday.getTimezoneOffset() * 60000);
+
   const today = new Date();
   
-  givenSunday.setHours(0, 0, 0, 0);
+  localGivenSunday.setHours(0, 0, 0, 0);
   today.setHours(0, 0, 0, 0);
 
-  const dayDiff = (givenSunday - today) / (1000 * 60 * 60 * 24);
+  const dayDiff = (localGivenSunday - today) / (1000 * 60 * 60 * 24);
 
   // says if it occurs in the 'past', the 'future', or 'current' week
   let when = 'unknown';
@@ -122,9 +128,18 @@ function getNextSunday() {
 const getPageValues = (key) => {
   const dKey = new Date(`${key}`);
   dKey.setHours(0, 0, 0, 0);
-  dKey.setDate(dKey.getDate() + 1);
+
+  // Only add one day if the current day is not Sunday
+  if (dKey.getDay() !== 0) {
+    dKey.setDate(dKey.getDate() + 1);
+  }
 
   const { prevKey, dateKey, nextKey } = getKeys(dKey);
+
+  if (!DB[dateKey]) {
+    console.error(`ERROR: No data found for dateKey: ${dateKey}`);
+    return {};
+  }
 
   const isCurrentWeek = getIsCurrentWeek(dateKey);
 

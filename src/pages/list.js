@@ -1,15 +1,16 @@
 "use client";
 
 import React from "react";
-import ListAllSundays from "@/components/ListAllSundays";
+import FireTest from "@/components/FireTest";
 
-export default function List() {
+export default function Home() {
+
   return (
-    <ListAllSundays />
+      <div>
+        <FireTest />
+      </div>
   );
 }
-
-
 
 
 

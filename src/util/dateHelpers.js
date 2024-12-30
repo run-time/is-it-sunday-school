@@ -3,7 +3,8 @@ lesson scraper from url -- https://www.churchofjesuschrist.org/study/manual/come
 console.log(`"lesson": { "title": "${document.querySelector('.scripture-ref').innerText}", "description": "${document.querySelector('.title-number').innerText.split('“')[1].split('”')[0]}", "link": "${window.location.href}" }`);
 */
 
-import DB from './data.json' assert { type: 'json' };
+import { dbBackup } from "./firebase";
+const DB = { ...dbBackup };
 
 const keyDate = (value) => {
   const today = new Date(value);

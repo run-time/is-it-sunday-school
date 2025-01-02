@@ -10,8 +10,10 @@ const Answer = () => {
   }
 
   const state = useAppState();
-  const position = capFirst(state.sundayWeekCount);
-
+  let position = capFirst(state.sundayWeekCount);
+  if (position === 'Gc') {
+    position = '';
+  }
 
   const PastAnswer = () => {
     return (

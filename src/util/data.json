@@ -163,7 +163,7 @@
   },
   "2025-04-06": {
     "date": "April 6, 2025",
-    "sundayWeekCount": "first",
+    "sundayWeekCount": "gc",
     "lesson": {
       "title": "Doctrine and Covenants 29",
       "description": "Jesus Christ Will Gather His People",

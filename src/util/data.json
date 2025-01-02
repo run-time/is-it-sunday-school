@@ -397,7 +397,7 @@
   },
   "2025-10-05": {
     "date": "October 5, 2025",
-    "sundayWeekCount": "first",
+    "sundayWeekCount": "gc",
     "lesson": {
       "title": "Doctrine and Covenants 109-110",
       "description": "It Is Thy House, a Place of Thy Holiness",

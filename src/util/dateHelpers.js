@@ -52,10 +52,10 @@ const getSundayClassroom = (weekCount) => {
       calcRoom = "EQ / RS";
       break;
     case "fifth":
-      calcRoom = "Bishop's Choice (combined)";
+      calcRoom = "Bishop's Choice";
       break;
     case "gc":
-      calcRoom = "General Conference (Saturday and Sunday)";
+      calcRoom = "General Conference";
       break;
     default:
       // error - there can't be more than 5 sundays in a month

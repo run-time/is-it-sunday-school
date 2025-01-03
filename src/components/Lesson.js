@@ -5,7 +5,7 @@ import { useAppState } from "@/state/AppStore";
 
 const Lesson = () => {
   const state = useAppState();
-  const {title, description, link} = state?.lesson || { title: '', description: '', link: '' };
+  const {title, description, link} = state?.view?.lesson || { title: '', description: '', link: '' };
   
   return (
     <div className="row justify-center">

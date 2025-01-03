@@ -1,14 +1,15 @@
 "use client";
 
 import React from "react";
-import FireTest from "@/components/FireTest";
+import { AppProvider } from "../state/AppStore";
+import FirebaseReader from "@/components/FirebaseReader";
 
 export default function Home() {
 
   return (
-      <div>
-        <FireTest />
-      </div>
+      <AppProvider>
+        <FirebaseReader />
+      </AppProvider>
   );
 }
 

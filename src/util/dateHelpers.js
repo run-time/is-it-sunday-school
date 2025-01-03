@@ -3,9 +3,6 @@ lesson scraper from url -- https://www.churchofjesuschrist.org/study/manual/come
 console.log(`"lesson": { "title": "${document.querySelector('.scripture-ref').innerText}", "description": "${document.querySelector('.title-number').innerText.split('“')[1].split('”')[0]}", "link": "${window.location.href}" }`);
 */
 
-import { dbBackup } from "./firebase";
-const DB = { ...dbBackup };
-
 const keyDate = (value) => {
   const today = new Date(value);
   const year = today.getFullYear();
@@ -129,7 +126,7 @@ function getNextSunday() {
   return formatDateToString(nextSunday);
 }
 
-const getPageValues = (key) => {
+const getPageValues = (key, DB) => {
   const dKey = new Date(`${key}`);
   dKey.setHours(0, 0, 0, 0);
 

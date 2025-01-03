@@ -1,20 +1,35 @@
 import { getPageValues } from '../util/dateHelpers';
 
-const appInitialState = {
+const appSettings = {
+  debug: false,
   minSunday: "2024-12-01",
   maxSunday: "2025-12-28"
 };
 
-const appReducer = (state, action) => {
-  // console.log("ACTION");
-  // console.log(action);
+const appInitialState = {
+  data: null,
+  settings: appSettings,
+  view: null,
+};
 
+const appReducer = (state, action) => {
   let change = { ...state };
 
   switch (action.type) {
     case "INITIAL_LOAD": {
-      // console.log("INITIAL_LOAD");
-      const values = getPageValues(action.payload.key);
+      if (state?.settings?.debug) {
+        console.log("--------------------");
+        console.log("INITIAL_LOAD");
+        console.log({ ...action });
+      }
+
+      // if there is no payload.data then the PAGE is broken
+      if (!action.payload.data) {
+        console.error("ERROR: No data returned from FirebaseReader");
+        break;
+      }
+
+      const values = getPageValues(action.payload.key, action.payload.data);
 
       // if there are no values, then the PAGE is broken
       if (!values) {
@@ -22,19 +37,44 @@ const appReducer = (state, action) => {
         break;
       }
 
-      change = { ...state, ...values };
+      change = { ...change, view: { ...values }, data: { ...action.payload.data } };
+
+      if (state?.settings?.debug) {
+        console.log("--------------------");
+      }
+
       break;
     }
     case "NEXT_WEEK": {
-      // console.log("NEXT_WEEK");
-      const values = getPageValues(state.nextKey);
-      change = { ...state, ...values };
+      if (state?.settings?.debug) {
+        console.log("--------------------");
+        console.log("NEXT_WEEK");
+        console.log({ ...action });
+      }
+
+      const values = getPageValues(state?.view?.nextKey, state?.data);
+      change = { ...change, view: { ...values } };
+
+      if (state?.settings?.debug) {
+        console.log("--------------------");
+      }
+
       break;
     }
     case "LAST_WEEK": {
-      // console.log("LAST_WEEK");
-      const values = getPageValues(state.prevKey);
-      change = { ...state, ...values };
+      if (state?.settings?.debug) {
+        console.log("--------------------");
+        console.log("LAST_WEEK");
+        console.log({ ...action });
+      }
+
+      const values = getPageValues(state?.view?.prevKey, state?.data);
+      change = { ...change, view: { ...values } };
+
+      if (state?.settings?.debug) {
+        console.log("--------------------");
+      }
+
       break;
     }
     default: {
@@ -42,11 +82,14 @@ const appReducer = (state, action) => {
     }
   }
 
-  // console.log("BEFORE");
-  // console.log({ ...state });
-  // console.log("AFTER");
-  // console.log({ ...change });
-  // console.log("====================");
+  if (state?.settings?.debug) {
+    console.log("====================");
+    console.log("BEFORE");
+    console.log({ ...state });
+    console.log("AFTER");
+    console.log({ ...change });
+    console.log("====================");
+  }
 
   return { ...change };
 };

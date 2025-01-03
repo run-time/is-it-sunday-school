@@ -9,8 +9,8 @@ import { useAppState } from "@/state/AppStore";
 
 const Header = () => {
   const state = useAppState();
-  const hideLastButton = state.dateKey === state.minSunday;
-  const hideNextButton = state.dateKey === state.maxSunday;
+  const hideLastButton = state?.view?.dateKey === state.settings.minSunday;
+  const hideNextButton = state?.view?.dateKey === state.settings.maxSunday;
 
   return (
     <div className="row justify-center">

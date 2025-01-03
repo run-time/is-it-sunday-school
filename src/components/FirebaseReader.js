@@ -6,7 +6,7 @@ import { dbRef, onValue, dbBackup } from '../util/firebase';
 import { getNextSunday } from "@/util/dateHelpers";
 
 function FirebaseReader() {
-  const [data, setData] = useState(null);
+  const [data, setData] = useState(dbBackup);
   const calcNextSunday = getNextSunday();
   const dispatch = useAppDispatch();
   const state = useAppState();

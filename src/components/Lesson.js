@@ -7,7 +7,9 @@ const Lesson = () => {
   const state = useAppState();
   const {title, description, link} = state?.view?.lesson || { title: '', description: '', link: '' };
   
-  return (
+  const hideLesson = !title || !link;
+
+  return (hideLesson) ? null : (
     <div className="row justify-center">
       <div className="card">
         <div className="container">

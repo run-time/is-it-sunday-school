@@ -61,8 +61,10 @@ const Answer = () => {
       </div>
     );
   }
+
+  const hideAnswer = !state?.view?.dateKey;
   
-  return (
+  return (hideAnswer) ? null : (
     <div className="row justify-center">
       <div className="card">
         <h1 className="text-xxxl">{(state?.view?.isSundaySchool) ? 'YES' : 'NO'}</h1>

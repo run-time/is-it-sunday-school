@@ -11,8 +11,9 @@ const Header = () => {
   const state = useAppState();
   const hideLastButton = state?.view?.dateKey === state.settings.minSunday;
   const hideNextButton = state?.view?.dateKey === state.settings.maxSunday;
+  const hideButtons = !state?.view?.dateKey;
 
-  return (
+  return (hideButtons) ? null : (
     <div className="row justify-center">
       {!hideLastButton && <div className="card text-m">
         <ButtonLast />

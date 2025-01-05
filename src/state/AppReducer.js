@@ -29,7 +29,7 @@ const appReducer = (state, action) => {
         break;
       }
 
-      const values = getPageValues(action.payload.key, action.payload.data);
+      const values = getPageValues(action.payload.key, action.payload.data.data);
 
       // if there are no values, then the PAGE is broken
       if (!values) {
@@ -37,7 +37,7 @@ const appReducer = (state, action) => {
         break;
       }
 
-      change = { ...change, view: { ...values }, data: { ...action.payload.data } };
+      change = { ...change, view: { ...values }, data: { ...action.payload.data.data }, podcast: { ...action.payload.data.podcast } };
 
       if (state?.settings?.debug) {
         console.log("--------------------");

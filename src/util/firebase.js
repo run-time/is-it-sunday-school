@@ -15,7 +15,7 @@ const firebaseConfig = {
 
 const app = initializeApp(firebaseConfig);
 const db = getDatabase(app);
-const dbRef = ref(db, 'ss/data');
+const dbRef = ref(db, 'ss');
 const auth = getAuth();
 
 signInAnonymously(auth)

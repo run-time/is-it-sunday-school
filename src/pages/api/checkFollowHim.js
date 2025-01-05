@@ -7,32 +7,46 @@ export default async function handler(req, res) {
     
     // 'data' now contains the raw HTML content
 
-    // <h4><span style="color: #b88c4d;">December 30 – January 5</span></h4>
-    const date = data.match(/<h4><span style="color: #b88c4d;">(.+?)<\/span><\/h4>/)[1];
-    const dateParts = date.split(' &#8211; ');
-    const startDate = dateParts[0].trim();
-    const endDate = dateParts[1].trim();
+    // start by getting all the episodes from split '>EPISODE '
+    const episodes = data.split('>EPISODE ');
 
-    // <p style="text-align: center;">EPISODE 1 – The Restoration of the Gospel of Jesus Christ</p>
-    const title = data.match(/<p style="text-align: center;">(.+?)<\/p>/)[1];
-    const titleParts = title.split(' &#8211; ');
-    const episode = titleParts[0].trim();
-    const description = titleParts[1].trim();
-    
-    // <a class="et_pb_button et_pb_button_4 et_pb_bg_layout_light" href="https://youtu.be/rLJ0Rqk6FoY" target="_blank" data-icon="">YOUTH</a>
-    const parts = data.split('href="https://youtu.be/');
-    const links = [];
+    // throw away the first part of the split
+    episodes.shift();
 
-    parts.forEach((link, index) => {
-      if (index > 0) {
-        const url = link.split('"')[0];
-        links.push(url);
-      }
+    // now we have an array of episodes
+    const allEpisodes = {};
+
+    episodes.forEach((episode, episodeIndex) => {
+      const episodeLinks = [];
+      const links = episode.split('href="https://youtu.be/');
+      links.forEach((link, index) => {
+        if (index > 0) {
+          const url = link.split('"')[0];
+          episodeLinks.push('https://youtu.be/' + url);
+        }
+      });
+
+      // Extract date
+      const dateMatch = episode.match(/<h4><span style="color: #b88c4d;">(.+?)<\/span><\/h4>/);
+      const dateStr = dateMatch ? dateMatch[1].split(' &#8211; ')[1].trim() : `episode_${episodeIndex + 1}`;
+
+      // Convert date to "yyyy-mm-dd" format
+      const dateParts = dateStr.split(' ');
+      const month = new Date(Date.parse(dateParts[0] +" 1, 2022")).getMonth() + 1;
+      const day = parseInt(dateParts[1]);
+      const year = new Date().getFullYear();
+      const formattedDate = `${year}-${month.toString().padStart(2, '0')}-${day.toString().padStart(2, '0')}`;
+
+      allEpisodes[formattedDate] = episodeLinks;
     });
 
-    res.status(200).json({ date: { startDate, endDate }, title: { episode, description }, links });
-  } catch (err) {
-    console.error(err);
-    res.status(500).json({ error: 'Failed to fetch data' });
+    // allEpisodes now contains all YouTube links from all episodes in the desired format
+    console.log(allEpisodes);
+
+    res.status(200).json({ raw: data, allEpisodes });
+
+  } catch (error) {
+    console.error(error);
+    res.status(500).json({ error: 'Internal Server Error' });
   }
 }

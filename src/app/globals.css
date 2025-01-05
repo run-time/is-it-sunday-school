@@ -98,14 +98,12 @@ a:hover {
   font-family: sans-serif;
   border: 1px solid #dadada;
   box-shadow: 8px 8px 12px -6px rgba(0, 0, 0, 0.2);
-  margin: 40px 10px;
-  padding: 20px 10px;
+  padding: 20px 40px;
 }
 
 .container-title {
   font-size: 28px;
   font-weight: bold;
-  padding: 8px;
 }
 
 .container-body {
@@ -123,6 +121,16 @@ a:hover {
 .container-value {
   display: inline-block;
   margin-right: 16px;
+  text-align: left;
+}
+
+.container-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  list-style-type: none;
+  font-size: 22px;
+  line-height: 40px;
 }
 
 .light {

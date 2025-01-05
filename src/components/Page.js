@@ -6,6 +6,7 @@ import FirebaseReader from "./FirebaseReader";
 import Header from "@/components/Header";
 import Answer from "@/components/Answer";
 import Lesson from "@/components/Lesson";
+import Podcast from "@/components/Podcast";
 
 const Page = () => {
   return (
@@ -14,6 +15,7 @@ const Page = () => {
         <Header />
         <Answer />
         <Lesson />
+        <Podcast />
       </div>
   );
 };

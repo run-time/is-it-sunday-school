@@ -12,7 +12,7 @@ function FirebaseReader() {
   const state = useAppState();
 
   useEffect(() => {
-    if (data && !state?.data) {
+    if (data && !state?.data?.data) {
       dispatch({ type: "INITIAL_LOAD", payload: { key: calcNextSunday, data } });
     }
   }, [data]);

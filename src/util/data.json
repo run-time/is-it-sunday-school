@@ -516,14 +516,264 @@
   },
   "podcast": {
     "2025-01-05": [
-      {"title": "Sacred Grove Shenanigans", "url": "https://youtu.be/rLJ0Rqk6FoY"},
-      {"title": "The Restoration of the Gospel of Christ - Part 1", "url": "https://youtu.be/tEIkC1LDF40"},
-      {"title": "The Restoration of the Gospel of Christ - Part 2", "url": "https://youtu.be/UhfsfFpqMOk"}
+      {"title": "Sacred Grove Shenanigans", "url": "rLJ0Rqk6FoY"},
+      {"title": "The Restoration of the Gospel of Christ - Part 1", "url": "tEIkC1LDF40"},
+      {"title": "The Restoration of the Gospel of Christ - Part 2", "url": "UhfsfFpqMOk"}
     ],
     "2025-01-12": [
-      {"title": "I Looked Out the Window and What Did I See? Earth!", "url": "https://youtu.be/aOJLjPZfrSw"},
-      {"title": "Doctrine & Covenants Section 1 - Part 1", "url": "https://youtu.be/NIUXQP_LC3s"},
-      {"title": "Doctrine & Covenants Section 1 - Part 2", "url": "https://youtu.be/7uUi-lzXXWM"}
+      {"title": "I Looked Out the Window and What Did I See? Earth!", "url": "aOJLjPZfrSw"},
+      {"title": "Doctrine & Covenants Section 1 - Part 1", "url": "NIUXQP_LC3s"},
+      {"title": "Doctrine & Covenants Section 1 - Part 2", "url": "7uUi-lzXXWM"}
+    ],
+    "2025-01-19": [
+      {"title": "The Prophet Didn't Know, But She Did", "url": "R19CtCCfPkM"},
+      {"title": "I Saw a Pillar of Light - Part 1", "url": "-lUQ4O2Au8k"},
+      {"title": "I Saw a Pillar of Light - Part 2", "url": "p9_tlNjC5Do"}
+    ],
+    "2025-01-26": [
+      {"title": "One Man's Garbage, Another Man's History", "url": "9WAc96gG_c0"},
+      {"title": "Doctrine & Covenants 2, JSH 1:27-65 - Part 1", "url": "ZcMVn4TWKUQ"},
+      {"title": "Doctrine & Covenants 2, JSH 1:27-65 - Part 2", "url": "YjDvx5rb-f4"}
+    ],
+    "2025-02-02": [
+      {"title": "Dayton's Legs", "url": "kuBMkZkfl78"},
+      {"title": "Doctrine & Covenants 3-5 - Part 1", "url": "lK4S4M4T1MY"},
+      {"title": "Doctrine & Covenants 3-5 - Part 2", "url": "ame2rocgec4"}
+    ],
+    "2025-02-09": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-02-16": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-02-23": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-03-02": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-03-09": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-03-16": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-03-23": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-03-30": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-04-06": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-04-13": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-04-20": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-04-27": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-05-04": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-05-11": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-05-18": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-05-25": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-06-01": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-06-08": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-06-15": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-06-22": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-06-29": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-07-06": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-07-13": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-07-20": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-07-27": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-08-03": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-08-10": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-08-17": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-08-24": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-08-31": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-09-07": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-09-14": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-09-21": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-09-28": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-10-05": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-10-12": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-10-19": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-10-26": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-11-02": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-11-09": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-11-16": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-11-23": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-11-30": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-12-07": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-12-14": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-12-21": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
+    ],
+    "2025-12-28": [
+      {"title": "", "url": ""},
+      {"title": "", "url": ""},
+      {"title": "", "url": ""}
     ]
   }
 }

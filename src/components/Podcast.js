@@ -11,8 +11,9 @@ const Podcast = () => {
   }
 
   const links = state?.podcast[state?.view?.dateKey] || [];
+  const firstLinkEmpty = links[0]?.url === "";
 
-  if (!links || links?.length < 1) {
+  if (!links || links?.length < 1 || firstLinkEmpty) {
     return null;
   } else {
     return (

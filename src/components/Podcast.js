@@ -2,6 +2,7 @@
 
 import React from "react";
 import { useAppState } from "@/state/AppStore";
+import Line from "@/components/Line";
 
 const Podcast = () => {
   const state = useAppState();
@@ -21,6 +22,7 @@ const Podcast = () => {
         <div className="card">
           <div className="container">
             <div className="container-title">followHIM Podcasts</div>
+            <Line />
             <div className="container-body">
               <div className="podcast-links-container">
                 {links.map((link, i) => (

@@ -2,6 +2,7 @@
 
 import React from "react";
 import { useAppState } from "@/state/AppStore";
+import Line from "@/components/Line";
 
 const Lesson = () => {
   const state = useAppState();
@@ -14,6 +15,7 @@ const Lesson = () => {
       <div className="card">
         <div className="container">
           <div className="container-title">Come Follow Me Lesson</div>
+          <Line />
           <div className="container-body">
             <span className="container-value">
               <a className="come-follow-me-link" href={link} target="_blank" rel="noopener noreferrer" >

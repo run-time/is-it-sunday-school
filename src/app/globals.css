@@ -66,6 +66,12 @@ a:hover {
   max-width: 80vw;
 }
 
+.line {
+  border-bottom: 1px solid #dadada;
+  margin: 0 0 12px 0;
+  min-width: 70vw;
+}
+
 .justify-left {
   text-align: left;
 }
@@ -391,21 +397,25 @@ left: 4px;
 }
 
 .podcast-link-guest {
-  font-size: 0.6em;
+  font-size: 0.8em;
   font-style: italic;
   margin-top: 4px;
   opacity: 0.8;
 }
 
+.come-follow-me-link {
+  text-align: center;
+}
+
 .cfm-title {
   color: #368dda;
   text-decoration: none;
-  font-size: 3rem;
+  font-size: 4rem;
   font-weight: bold;
 }
 
 .cfm-description {
-  font-size: 1.8rem;
+  font-size: 2.4rem;
   font-style: italic;
   margin-top: 4px;
   opacity: 0.8;

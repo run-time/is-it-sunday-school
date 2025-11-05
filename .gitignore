@@ -1,2 +1,5 @@
 node_modules
 .next
+
+# Generated podcast data (for review before manual copying to data.json)
+scripts/podcast-output.json

@@ -512,268 +512,736 @@
         "description": "The Matchless Gift of God's Divine Son",
         "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/52-christmas"
       }
+    },
+    "2026-01-04": {
+      "date": "January 4, 2026",
+      "sundayWeekCount": "first",
+      "lesson": {
+        "title": "Introduction to the Old Testament",
+        "description": "",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/01"
+      }
+    },
+    "2026-01-11": {
+      "date": "January 11, 2026",
+      "sundayWeekCount": "second",
+      "lesson": {
+        "title": "Moses 1; Abraham 3",
+        "description": "This Is My Work and My Glory",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/02"
+      }
+    },
+    "2026-01-18": {
+      "date": "January 18, 2026",
+      "sundayWeekCount": "third",
+      "lesson": {
+        "title": "Genesis 1-2; Moses 2-3; Abraham 4-5",
+        "description": "In the Beginning God Created the Heaven and the Earth",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/03"
+      }
+    },
+    "2026-01-25": {
+      "date": "January 25, 2026",
+      "sundayWeekCount": "fourth",
+      "lesson": {
+        "title": "Genesis 3-4; Moses 4-5",
+        "description": "Where Art Thou?",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/04"
+      }
+    },
+    "2026-02-01": {
+      "date": "February 1, 2026",
+      "sundayWeekCount": "first",
+      "lesson": {
+        "title": "Genesis 5; Moses 6",
+        "description": "God Hath Made Me to Laugh",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/05"
+      }
+    },
+    "2026-02-08": {
+      "date": "February 8, 2026",
+      "sundayWeekCount": "second",
+      "lesson": {
+        "title": "Moses 7",
+        "description": "Zion, Because They Were of One Heart",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/06"
+      }
+    },
+    "2026-02-15": {
+      "date": "February 15, 2026",
+      "sundayWeekCount": "third",
+      "lesson": {
+        "title": "Genesis 6-11; Moses 8",
+        "description": "Make Thee an Ark",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/07"
+      }
+    },
+    "2026-02-22": {
+      "date": "February 22, 2026",
+      "sundayWeekCount": "fourth",
+      "lesson": {
+        "title": "Genesis 12-17; Abraham 1-2",
+        "description": "I Will Make of Thee a Great Nation",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/08"
+      }
+    },
+    "2026-03-01": {
+      "date": "March 1, 2026",
+      "sundayWeekCount": "first",
+      "lesson": {
+        "title": "Genesis 18-23",
+        "description": "Is Anything Too Hard for the Lord?",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/09"
+      }
+    },
+    "2026-03-08": {
+      "date": "March 8, 2026",
+      "sundayWeekCount": "second",
+      "lesson": {
+        "title": "Genesis 24-33",
+        "description": "Surely the Lord Is in This Place",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/10"
+      }
+    },
+    "2026-03-15": {
+      "date": "March 15, 2026",
+      "sundayWeekCount": "third",
+      "lesson": {
+        "title": "Genesis 37-41",
+        "description": "Ye Thought Evil against Me; but God Meant It unto Good",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/11"
+      }
+    },
+    "2026-03-22": {
+      "date": "March 22, 2026",
+      "sundayWeekCount": "fourth",
+      "lesson": {
+        "title": "Genesis 42-50",
+        "description": "God Shall Be with You",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/12"
+      }
+    },
+    "2026-03-29": {
+      "date": "March 29, 2026",
+      "sundayWeekCount": "fifth",
+      "lesson": {
+        "title": "Exodus 1-6",
+        "description": "I Have Heard the Cry of My People",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/13"
+      }
+    },
+    "2026-04-05": {
+      "date": "April 5, 2026",
+      "sundayWeekCount": "gc",
+      "lesson": {
+        "title": "Easter",
+        "description": "He Will Swallow Up Death in Victory",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/14"
+      }
+    },
+    "2026-04-12": {
+      "date": "April 12, 2026",
+      "sundayWeekCount": "second",
+      "lesson": {
+        "title": "Exodus 7-13",
+        "description": "That Thou Mayest Tell in the Ears of Thy Son",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/15"
+      }
+    },
+    "2026-04-19": {
+      "date": "April 19, 2026",
+      "sundayWeekCount": "third",
+      "lesson": {
+        "title": "Exodus 14-18",
+        "description": "Stand Still, and See the Salvation of the Lord",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/16"
+      }
+    },
+    "2026-04-26": {
+      "date": "April 26, 2026",
+      "sundayWeekCount": "fourth",
+      "lesson": {
+        "title": "Exodus 19-20; 24; 31-34",
+        "description": "A Peculiar Treasure unto Me",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/17"
+      }
+    },
+    "2026-05-03": {
+      "date": "May 3, 2026",
+      "sundayWeekCount": "first",
+      "lesson": {
+        "title": "Exodus 35-40; Leviticus 1; 4; 16; 19",
+        "description": "A House for God to Dwell",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/18"
+      }
+    },
+    "2026-05-10": {
+      "date": "May 10, 2026",
+      "sundayWeekCount": "second",
+      "lesson": {
+        "title": "Numbers 11-14; 20-24; 27",
+        "description": "The Lord's Hand Is Not Shortened",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/19"
+      }
+    },
+    "2026-05-17": {
+      "date": "May 17, 2026",
+      "sundayWeekCount": "third",
+      "lesson": {
+        "title": "Deuteronomy 6-8; 15; 18; 29-30; 34",
+        "description": "Hear, O Israel",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/20"
+      }
+    },
+    "2026-05-24": {
+      "date": "May 24, 2026",
+      "sundayWeekCount": "fourth",
+      "lesson": {
+        "title": "Joshua 1-8; 23-24",
+        "description": "Be Strong and of a Good Courage",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/21"
+      }
+    },
+    "2026-05-31": {
+      "date": "May 31, 2026",
+      "sundayWeekCount": "fifth",
+      "lesson": {
+        "title": "Judges 2-4; 6-8; 13-16",
+        "description": "The Lord Raised Up Judges",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/22"
+      }
+    },
+    "2026-06-07": {
+      "date": "June 7, 2026",
+      "sundayWeekCount": "first",
+      "lesson": {
+        "title": "Ruth; 1 Samuel 1-7",
+        "description": "Speak, Lord; for Thy Servant Heareth",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/23"
+      }
+    },
+    "2026-06-14": {
+      "date": "June 14, 2026",
+      "sundayWeekCount": "second",
+      "lesson": {
+        "title": "1 Samuel 8-10; 13; 15-16",
+        "description": "The Lord Looketh on the Heart",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/24"
+      }
+    },
+    "2026-06-21": {
+      "date": "June 21, 2026",
+      "sundayWeekCount": "third",
+      "lesson": {
+        "title": "1 Samuel 17-18; 24-26; 2 Samuel 5-7",
+        "description": "Who Is This Uncircumcised Philistine?",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/25"
+      }
+    },
+    "2026-06-28": {
+      "date": "June 28, 2026",
+      "sundayWeekCount": "fourth",
+      "lesson": {
+        "title": "2 Samuel 11-12; 1 Kings 3; 6-9; 11",
+        "description": "Give Thy Servant an Understanding Heart",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/26"
+      }
+    },
+    "2026-07-05": {
+      "date": "July 5, 2026",
+      "sundayWeekCount": "first",
+      "lesson": {
+        "title": "1 Kings 12-13; 17-22",
+        "description": "How Long Halt Ye between Two Opinions?",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/27"
+      }
+    },
+    "2026-07-12": {
+      "date": "July 12, 2026",
+      "sundayWeekCount": "second",
+      "lesson": {
+        "title": "2 Kings 2-7",
+        "description": "More with Us Than with Them",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/28"
+      }
+    },
+    "2026-07-19": {
+      "date": "July 19, 2026",
+      "sundayWeekCount": "third",
+      "lesson": {
+        "title": "2 Kings 16-25",
+        "description": "Stand Ye in the Ways, and See",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/29"
+      }
+    },
+    "2026-07-26": {
+      "date": "July 26, 2026",
+      "sundayWeekCount": "fourth",
+      "lesson": {
+        "title": "2 Chronicles 14-20; 26; 30",
+        "description": "If My People Will Humble Themselves",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/30"
+      }
+    },
+    "2026-08-02": {
+      "date": "August 2, 2026",
+      "sundayWeekCount": "first",
+      "lesson": {
+        "title": "Ezra 1; 3-7; Nehemiah 2; 4-6; 8",
+        "description": "The Joy of the Lord Is Your Strength",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/31"
+      }
+    },
+    "2026-08-09": {
+      "date": "August 9, 2026",
+      "sundayWeekCount": "second",
+      "lesson": {
+        "title": "Esther",
+        "description": "Who Knoweth Whether Thou Art Come for Such a Time?",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/32"
+      }
+    },
+    "2026-08-16": {
+      "date": "August 16, 2026",
+      "sundayWeekCount": "third",
+      "lesson": {
+        "title": "Job 1-3; 12-14; 19; 21-24; 38-40; 42",
+        "description": "I Know That My Redeemer Liveth",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/33"
+      }
+    },
+    "2026-08-23": {
+      "date": "August 23, 2026",
+      "sundayWeekCount": "fourth",
+      "lesson": {
+        "title": "Psalms 1-2; 8; 19-33; 40; 46",
+        "description": "The Lord Is My Shepherd",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/34"
+      }
+    },
+    "2026-08-30": {
+      "date": "August 30, 2026",
+      "sundayWeekCount": "fifth",
+      "lesson": {
+        "title": "Psalms 49-51; 61-66; 69-72; 77-78; 85-86",
+        "description": "Thy Loving Kindness Is before Mine Eyes",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/35"
+      }
+    },
+    "2026-09-06": {
+      "date": "September 6, 2026",
+      "sundayWeekCount": "first",
+      "lesson": {
+        "title": "Psalms 102-3; 110; 116-19; 127-28; 135-39; 146-50",
+        "description": "Bless the Lord, O My Soul",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/36"
+      }
+    },
+    "2026-09-13": {
+      "date": "September 13, 2026",
+      "sundayWeekCount": "second",
+      "lesson": {
+        "title": "Proverbs 1-4; 15-16; 22; 31; Ecclesiastes 1-3; 11-12",
+        "description": "Happy Is the Man That Findeth Wisdom",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/37"
+      }
+    },
+    "2026-09-20": {
+      "date": "September 20, 2026",
+      "sundayWeekCount": "third",
+      "lesson": {
+        "title": "Isaiah 1-12",
+        "description": "Unto Us a Child Is Born",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/38"
+      }
+    },
+    "2026-09-27": {
+      "date": "September 27, 2026",
+      "sundayWeekCount": "fourth",
+      "lesson": {
+        "title": "Isaiah 13-14; 22; 24-30; 35",
+        "description": "Look unto Me in Every Thought",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/39"
+      }
+    },
+    "2026-10-04": {
+      "date": "October 4, 2026",
+      "sundayWeekCount": "gc",
+      "lesson": {
+        "title": "Isaiah 40-49",
+        "description": "Comfort Ye My People",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/40"
+      }
+    },
+    "2026-10-11": {
+      "date": "October 11, 2026",
+      "sundayWeekCount": "second",
+      "lesson": {
+        "title": "Isaiah 50-57",
+        "description": "Look unto the Rock Whence Ye Are Hewn",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/41"
+      }
+    },
+    "2026-10-18": {
+      "date": "October 18, 2026",
+      "sundayWeekCount": "third",
+      "lesson": {
+        "title": "Isaiah 58-66",
+        "description": "To Proclaim Liberty to the Captives",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/42"
+      }
+    },
+    "2026-10-25": {
+      "date": "October 25, 2026",
+      "sundayWeekCount": "fourth",
+      "lesson": {
+        "title": "Jeremiah 1-3; 7; 16-18; 20",
+        "description": "Before I Formed Thee, I Knew Thee",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/43"
+      }
+    },
+    "2026-11-01": {
+      "date": "November 1, 2026",
+      "sundayWeekCount": "first",
+      "lesson": {
+        "title": "Jeremiah 31-33; 36-38; Lamentations 1; 3",
+        "description": "Behold, I Will Make a New Covenant",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/44"
+      }
+    },
+    "2026-11-08": {
+      "date": "November 8, 2026",
+      "sundayWeekCount": "second",
+      "lesson": {
+        "title": "Ezekiel 1-3; 33-34; 36-37; 47",
+        "description": "I Will Give Them One Heart",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/45"
+      }
+    },
+    "2026-11-15": {
+      "date": "November 15, 2026",
+      "sundayWeekCount": "third",
+      "lesson": {
+        "title": "Daniel 1-7",
+        "description": "The God of Heaven Setteth Up a Kingdom",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/46"
+      }
+    },
+    "2026-11-22": {
+      "date": "November 22, 2026",
+      "sundayWeekCount": "fourth",
+      "lesson": {
+        "title": "Hosea 1-6; 10-14; Joel",
+        "description": "I Will Betroth Thee unto Me",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/47"
+      }
+    },
+    "2026-11-29": {
+      "date": "November 29, 2026",
+      "sundayWeekCount": "fifth",
+      "lesson": {
+        "title": "Amos; Obadiah; Jonah",
+        "description": "Let Judgment Run Down as Waters",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/48"
+      }
+    },
+    "2026-12-06": {
+      "date": "December 6, 2026",
+      "sundayWeekCount": "first",
+      "lesson": {
+        "title": "Micah; Nahum; Habakkuk; Zephaniah",
+        "description": "What Doth the Lord Require of Thee?",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49"
+      }
+    },
+    "2026-12-13": {
+      "date": "December 13, 2026",
+      "sundayWeekCount": "second",
+      "lesson": {
+        "title": "Haggai 1-2; Zechariah 1-4; 7-14",
+        "description": "Thus Saith the Lord of Hosts; Consider Your Ways",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/50"
+      }
+    },
+    "2026-12-20": {
+      "date": "December 20, 2026",
+      "sundayWeekCount": "third",
+      "lesson": {
+        "title": "Malachi",
+        "description": "I Will Send My Messenger",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/51"
+      }
+    },
+    "2026-12-27": {
+      "date": "December 27, 2026",
+      "sundayWeekCount": "fourth",
+      "lesson": {
+        "title": "Christmas",
+        "description": "Unto You Is Born This Day a Saviour",
+        "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/52"
+      }
     }
   },
   "podcast": {
+    "2024-12-01": [
+      {"title": "Cross My Heart and Hope to Live", "url": "m0yxMEBL1m4", "guest": "followHIM Favorites", "raw": "Cross My Heart and Hope to Live • followHIM Favorites • November 25 - December 1 • Come Follow Me"},
+      {"title": "Ether 12-15 - Part 1", "url": "G3wphmqC_fg", "guest": "Dr. Doug Benson", "raw": "Ether 12-15 Part 1 • Dr. Doug Benson • November 25 - December 1 • Come Follow Me"},
+      {"title": "Ether 12-15 - Part 2", "url": "_d4DA9UbksQ", "guest": "Dr. Doug Benson", "raw": "Ether 12-15 Part 2 • Dr. Doug Benson • November 25 - December 1 • Come Follow Me"}
+    ],
+    "2024-12-08": [
+      {"title": "Don't Forget to Remember", "url": "1EWExnQfxPQ", "guest": "followHIM Favorites", "raw": "Don't Forget to Remember • followHIM Favorites • December 2-8 • Come Follow Me"},
+      {"title": "Moroni 1-6 - Part 1", "url": "cxDVm4K6pZM", "guest": "Dr. Shalise Adams", "raw": "Moroni 1-6 Part 1 • Dr. Shalise Adams • December 2-8 • Come Follow Me"},
+      {"title": "Moroni 1-6 - Part 2", "url": "1LxRmL67QFA", "guest": "Dr. Shalise Adams", "raw": "Moroni 1-6 Part 2 • Dr. Shalise Adams • December 2-8 • Come Follow Me"}
+    ],
+    "2024-12-15": [
+      {"title": "Talk Show Truth", "url": "itqEyPiLEVI", "guest": "followHIM Favorites", "raw": "Talk Show Truth • followHIM Favorites • December 9 - 15 • Come Follow Me"},
+      {"title": "Moroni 7-9 - Part 1", "url": "wWR4bCKG6iU", "guest": "Dr. Mark Ogletree", "raw": "Moroni 7-9 Part 1 • Dr. Mark Ogletree • December 9-15 • Come Follow Me"},
+      {"title": "Moroni 7-9 - Part 2", "url": "VkVVP4Ascoc", "guest": "Dr. Mark Ogletree", "raw": "Moroni 7-9 Part 2 • Dr. Mark Ogletree • December 9-15 • Come Follow Me"}
+    ],
+    "2024-12-22": [
+      {"title": "What Are Your Intentions With My Book?", "url": "dCcJEw_C9wc", "guest": "followHIM Favorites", "raw": "What Are Your Intentions With My Book? • followHIM Favorites • December 16 - 22 • Come Follow Me"},
+      {"title": "Moroni 10 - Part 1", "url": "tzI1K8GhKgw", "guest": "Dr. Anthony Sweat", "raw": "Moroni 10 Part 1 • Dr. Anthony Sweat • December 16 - 22 • Come Follow Me"},
+      {"title": "Moroni 10 - Part 2", "url": "Z63ERQbtBz0", "guest": "Dr. Anthony Sweat", "raw": "Moroni 10 Part 2 • Dr. Anthony Sweat • December 16 - 22 • Come Follow Me"}
+    ],
+    "2024-12-29": [
+      { "title": "I Heard the Cow on Christmas Day", "url": "SoXrbcxFunU", "guest": "followHIM Favorites", "raw": "I Heard the Cow on Christmas Day"},
+      {"title": "Christmas - Part 1", "url": "pxZXgrnVr8g", "guest": "President & Sister Meredith", "raw": "Christmas Part 1  • President & Sister Meredith • December 23 - 29 • Come Follow Me"},
+      {"title": "Christmas - Part 2", "url": "zVdMDLvg8zY", "guest": "President & Sister Meredith", "raw": "Christmas Part 2  • President & Sister Meredith • December 23 - 29 • Come Follow Me"}
+    ],
     "2025-01-05": [
-      {"title": "Sacred Grove Shenanigans", "url": "rLJ0Rqk6FoY"},
-      {"title": "The Restoration of the Gospel of Christ - Part 1", "url": "tEIkC1LDF40"},
-      {"title": "The Restoration of the Gospel of Christ - Part 2", "url": "UhfsfFpqMOk"}
+      {"title": "Sacred Grove Shenanigans", "url": "rLJ0Rqk6FoY", "guest": "followHIM Favorites", "raw": "Sacred Grove Shenanigans • followHIM Favorites • December 30 - January 5 • Come Follow Me"},
+      {"title": "The Restoration of the Gospel of Christ - Part 1", "url": "tEIkC1LDF40", "guest": "Dr. Tyler Griffin", "raw": "The Restoration of the Gospel of Christ Part 1 • Dr. Tyler Griffin • Dec 30 - Jan 5 • Come Follow Me"},
+      {"title": "The Restoration of the Gospel of Christ - Part 2", "url": "UhfsfFpqMOk", "guest": "Dr. Tyler Griffin", "raw": "The Restoration of the Gospel of Christ Part 2 • Dr. Tyler Griffin • Dec 30 - Jan 5 • Come Follow Me"}
     ],
     "2025-01-12": [
-      {"title": "I Looked Out the Window and What Did I See? Earth!", "url": "aOJLjPZfrSw"},
-      {"title": "Doctrine & Covenants Section 1 - Part 1", "url": "NIUXQP_LC3s"},
-      {"title": "Doctrine & Covenants Section 1 - Part 2", "url": "7uUi-lzXXWM"}
+      {"title": "I Looked Out the Window and What Did I See? Earth!", "url": "aOJLjPZfrSw", "guest": "followHIM Favorites", "raw": "I Looked Out the Window and What Did I See? Earth! • followHIM Favorites • Jan 6-12 • Come Follow Me"},
+      {"title": "Doctrine & Covenants Section 1 - Part 1", "url": "NIUXQP_LC3s", "guest": "Dr. J.B. Haws", "raw": "Doctrine & Covenants Section 1 Part 1 • Dr. J.B. Haws • January 6 - January 12 • Come Follow Me"},
+      {"title": "Doctrine & Covenants Section 1 - Part 2", "url": "7uUi-lzXXWM", "guest": "Dr. J.B. Haws", "raw": "Doctrine & Covenants Section 1 Part 2 • Dr. J.B. Haws • January 6 - January 12 • Come Follow Me"}
     ],
     "2025-01-19": [
-      {"title": "The Prophet Didn't Know, But She Did", "url": "R19CtCCfPkM"},
-      {"title": "I Saw a Pillar of Light - Part 1", "url": "-lUQ4O2Au8k"},
-      {"title": "I Saw a Pillar of Light - Part 2", "url": "p9_tlNjC5Do"}
+      {"title": "The Prophet Didn't Know, But She Did", "url": "R19CtCCfPkM", "guest": "followHIM Favorites", "raw": "The Prophet Didn't Know, But She Did  • followHIM Favorites • January 13-19 • Come Follow Me"},
+      {"title": "Joseph Smith History 1:1-26 - Part 1", "url": "-lUQ4O2Au8k", "guest": "Dr. Maclane Heward", "raw": "Joseph Smith History 1:1-26 Part 1 • Dr. Maclane Heward • January 13-19 • Come Follow Me"},
+      {"title": "Joseph Smith History 1:1-26 - Part 2", "url": "p9_tlNjC5Do", "guest": "Dr. Maclane Heward", "raw": "Joseph Smith History 1:1-26 Part 2 • Dr. Maclane Heward • January 13-19 • Come Follow Me"},
+      {"title": "Voices of the Restoration #1", "url": "yPyVXjF1u3s", "guest": "Dr. Gerrit Dirkmaat", "raw": "Voices of the Restoration #1 • Joseph Smith's Family • Dr. Gerrit Dirkmaat • Jan 13-19"}
     ],
     "2025-01-26": [
-      {"title": "One Man's Garbage, Another Man's History", "url": "9WAc96gG_c0"},
-      {"title": "Doctrine & Covenants 2, JSH 1:27-65 - Part 1", "url": "ZcMVn4TWKUQ"},
-      {"title": "Doctrine & Covenants 2, JSH 1:27-65 - Part 2", "url": "YjDvx5rb-f4"}
+      {"title": "One Man's Garbage, Another Man's History", "url": "9WAc96gG_c0", "guest": "followHIM Favorites", "raw": "One Man's Garbage, Another Man's History • followHIM Favorites • January 20-26 • Come Follow Me"},
+      {"title": "D&C 2, JSH 1:27-65 - Part 1", "url": "ZcMVn4TWKUQ", "guest": "Dr. Scott Woodward", "raw": "D&C 2, JSH 1:27-65 Part 1 • Dr. Scott Woodward • January 20-26 • Come Follow Me"},
+      {"title": "D&C 2, JSH 1:27-65 - Part 2", "url": "YjDvx5rb-f4", "guest": "Dr. Scott Woodward", "raw": "D&C 2, JSH 1:27-65 Part 2 • Dr. Scott Woodward • January 20-26 • Come Follow Me"}
     ],
     "2025-02-02": [
-      {"title": "Dayton's Legs", "url": "kuBMkZkfl78"},
-      {"title": "Doctrine & Covenants 3-5 - Part 1", "url": "lK4S4M4T1MY"},
-      {"title": "Doctrine & Covenants 3-5 - Part 2", "url": "ame2rocgec4"}
+      {"title": "Dayton's Legs", "url": "kuBMkZkfl78", "guest": "followHIM Favorites", "raw": "Dayton's Legs • followHIM Favorites • January 27 - February 2 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 3-5 - Part 1", "url": "lK4S4M4T1MY", "guest": "Dr. Roberts Eaton", "raw": "Doctrine & Covenants 3-5 Part 1 • Dr. Roberts Eaton • January 27-February 2 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 3-5 - Part 2", "url": "ame2rocgec4", "guest": "Dr. Roberts Eaton", "raw": "Doctrine & Covenants 3-5 Part 2 • Dr. Roberts Eaton • January 27-February 2 • Come Follow Me"}
     ],
     "2025-02-09": [
-      {"title": "The Book of Mormon Just Clicks!", "url": "slKF38OFxtU"},
-      {"title": "Doctrine & Covenants 6-9 - Part 1", "url": "aaRD4viT0J4"},
-      {"title": "Doctrine & Covenants 6-9 - Part 2", "url": "jn7R2u0_xqs"}
+      {"title": "The Book of Mormon Just Clicks!", "url": "slKF38OFxtU", "guest": "followHIM Favorites", "raw": "The Book of Mormon Just Clicks! • followHIM Favorites • February 3-9 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 6-9 - Part 1", "url": "aaRD4viT0J4", "guest": "Dr. Taunalyn Ford", "raw": "Doctrine & Covenants 6-9 Part 1 • Dr. Taunalyn Ford • February 3-9 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 6-9 - Part 2", "url": "jn7R2u0_xqs", "guest": "Dr. Taunalyn Ford", "raw": "Doctrine & Covenants 6-9 Part 2 • Dr. Taunalyn Ford • February 3-9 • Come Follow Me"},
+      {"title": "Voices of the Restoration #2", "url": "QhmeY76N7iY", "guest": "Dr. Gerrit Dirkmaat", "raw": "Voices of the Restoration #2 • Translation of the Book of Mormon • Dr. Gerrit Dirkmaat • Feb. 3-9"}
     ],
     "2025-02-16": [
-      {"title": "I Can't See That Movie", "url": "3yWjGnT_YxQ"},
-      {"title": "Doctrine & Covenants 10-11 - Part 1", "url": "eSrbVHerbBE"},
-      {"title": "Doctrine & Covenants 10-11 - Part 2", "url": "KhWllNsL_EA"}
+      {"title": "I Can't See That Movie", "url": "3yWjGnT_YxQ", "guest": "February 10 - 16", "raw": "I Can't See That Movie • February 10 - 16 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 10-11 - Part 1", "url": "eSrbVHerbBE", "guest": "Sis. Chelsea Chipman", "raw": "Doctrine & Covenants 10-11 Part 1 • Sis. Chelsea Chipman • February 10 - 16 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 10-11 - Part 2", "url": "KhWllNsL_EA", "guest": "Sis. Chelsea Chipman", "raw": "Doctrine & Covenants 10-11 Part 2 • Sis. Chelsea Chipman • February 10 - 16 • Come Follow Me"}
     ],
     "2025-02-23": [
-      {"title": "Are You the One?", "url": "ZSoMsUZYDrM"},
-      {"title": "Doctrine & Covenants 12-17, JSH 1:66 - Part 1", "url": "w0GJdepHbr0"},
-      {"title": "Doctrine & Covenants 12-17, JSH 1:66 - Part 2", "url": "CKYMu2b0Cac"}
+      {"title": "Are You the One?", "url": "ZSoMsUZYDrM", "guest": "February 17 - 23", "raw": "Are You the One? • February 17 - 23 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 12-17, JSH 1:66; - Part 1", "url": "w0GJdepHbr0", "guest": "Dr. Wendy Ulrich", "raw": "Doctrine & Covenants 12-17, JSH 1:66; Part 1 • Dr. Wendy Ulrich • February 17 - 23 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 12-17, JSH 1:66; - Part 2", "url": "CKYMu2b0Cac", "guest": "Dr. Wendy Ulrich", "raw": "Doctrine & Covenants 12-17, JSH 1:66; Part 2 • Dr. Wendy Ulrich • February 17 - 23"},
+      {"title": "Voices of the Restoration #3", "url": "dEJbCCR16JM", "guest": "Dr. Gerrit Dirkmaat", "raw": "Voices of the Restoration #3 • Witnesses of the Book of Mormon • Dr. Gerrit Dirkmaat • Feb. 17-23"}
     ],
     "2025-03-02": [
-      {"title": "Humans or Helicopters?", "url": "6_1iumB0_OM"},
-      {"title": "Doctrine & Covenants 18 - Part 1", "url": "5h8tsQOwlYw"},
-      {"title": "Doctrine & Covenants 18 - Part 2", "url": "6C33l0Ub1A0"}
+      {"title": "Humans or Helicopters?", "url": "6_1iumB0_OM", "guest": "February 24 - March 2", "raw": "Humans or Helicopters? • February 24 - March 2 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 18 - Part 1", "url": "5h8tsQOwlYw", "guest": "Dr. Steven C. Harper", "raw": "Doctrine & Covenants 18 Part 1 • Dr. Steven C. Harper • February 24 - March 2 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 18 - Part 2", "url": "6C33l0Ub1A0", "guest": "Dr. Steven C. Harper", "raw": "Doctrine & Covenants 18 Part 2 • Dr. Steven C. Harper • February 24 - March 2 • Come Follow Me"}
     ],
     "2025-03-09": [
-      {"title": "Jesus Says We Have to Get Divorced", "url": "DfcwA8rem5I"},
-      {"title": "Doctrine & Covenants 19 - Part 1", "url": "EA1BrcNzX3w"},
-      {"title": "Doctrine & Covenants 19 - Part 2", "url": "peuAxlMWd9Y"}
+      {"title": "Jesus Says We Have to Get Divorced", "url": "DfcwA8rem5I", "guest": "March 3 - 9", "raw": "Jesus Says We Have to Get Divorced • March 3 - 9 • Come, Follow Me"},
+      {"title": "Doctrine & Covenants 19 - Part 1", "url": "EA1BrcNzX3w", "guest": "Andy Horton", "raw": "Doctrine & Covenants 19 Part 1 • Andy Horton • March 3 - 9 • Come, Follow Me"},
+      {"title": "Doctrine & Covenants 19 - Part 2", "url": "peuAxlMWd9Y", "guest": "Andy Horton", "raw": "Doctrine & Covenants 19 Part 2 • Andy Horton • March 3 - 9 • Come, Follow Me"}
     ],
     "2025-03-16": [
-      {"title": "Home Teaching Drug Deal ", "url": "MNtgM0EI8uI"},
-      {"title": "Doctrine & Covenants 20-22 - Part 1", "url": "lUZC5IlW4yY"},
-      {"title": "Doctrine & Covenants 20-22 - Part 2", "url": "se2Ymvnls00"}
+      {"title": "Home Teaching Drug Deal", "url": "MNtgM0EI8uI", "guest": "followHIM Favorites", "raw": "Home Teaching Drug Deal • followHIM Favorites • March 10-16 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 20-22 - Part 1", "url": "lUZC5IlW4yY", "guest": "Dr. Casey Griffiths", "raw": "Doctrine & Covenants 20-22 Part 1 • Dr. Casey Griffiths • March 10-16 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 20-22 - Part 2", "url": "se2Ymvnls00", "guest": "Dr. Casey Griffiths", "raw": "Doctrine & Covenants 20-22 Part 2 • Dr. Casey Griffiths • March 10-16 • Come Follow Me"}
     ],
     "2025-03-23": [
-      {"title": "Replanting Weeds", "url": "vml0JxIJSZA"},
-      {"title": "Doctrine & Covenants 23-26 - Part 1", "url": "MOwTpHULWOE"},
-      {"title": "Doctrine & Covenants 23-26 - Part 2", "url": "Zycuu1Zc7Ig"}
+      {"title": "Replanting Weeds", "url": "vml0JxIJSZA", "guest": "followHIM Favorites", "raw": "Replanting Weeds • followHIM Favorites • March 17-23 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 23-26 - Part 1", "url": "MOwTpHULWOE", "guest": "Sis. Morgan Pearson", "raw": "Doctrine & Covenants 23-26 Part 1 • Sis. Morgan Pearson • March 17-March 23 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 23-26 - Part 2", "url": "Zycuu1Zc7Ig", "guest": "Sis. Morgan Pearson", "raw": "Doctrine & Covenants 23-26 Part 2 • Sis. Morgan Pearson • March 17-March 23 • Come Follow Me"},
+      {"title": "Voices of the Restoration #4", "url": "WPYGicnVsZE", "guest": "Dr. Gerrit Dirkmaat", "raw": "Voices of the Restoration #4 • Emma Smith • Dr. Gerrit Dirkmaat • March 17 - 23 • Come Follow Me"}
     ],
     "2025-03-30": [
-      {"title": "Sacrament in Space", "url": "jkNyQutRAg8"},
-      {"title": "Doctrine & Covenants 27 - Part 1", "url": "t6IGvT4sPFk"},
-      {"title": "Doctrine & Covenants 27 - Part 2", "url": "wRm2Q09x2E0"}
+      {"title": "Sacrament in Space", "url": "jkNyQutRAg8", "guest": "followHIM Favorites", "raw": "Sacrament in Space • followHIM Favorites • March 24 - 30 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 28", "url": "wRm2Q09x2E0", "guest": "Dr. Matthew Richardson", "raw": "Doctrine & Covenants 28 • Dr. Matthew Richardson • March 24 - 30 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 27", "url": "t6IGvT4sPFk", "guest": "Dr. Matthew Richardson", "raw": "Doctrine & Covenants 27 • Dr. Matthew Richardson • March 24 - 30 • Come Follow Me"}
     ],
     "2025-04-06": [
-      {"title": "The Parable of the One Quarterback ", "url": "5-jhOrpg7rk"},
-      {"title": "Doctrine & Covenants 29 - Part 1", "url": "TQlbd9yrYvM"},
-      {"title": "Doctrine & Covenants 29 - Part 2", "url": "YpgoiNE3dN4"}
+      {"title": "The Parable of the One Quarterback", "url": "5-jhOrpg7rk", "guest": "followHIM Favorites", "raw": "The Parable of the One Quarterback • followHIM Favorites • March 31 - April 6 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 29 - Part 1", "url": "TQlbd9yrYvM", "guest": "Brother Eric Richards", "raw": "Doctrine & Covenants 29 Part 1 • Brother Eric Richards • March 31 - April 6 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 29 - Part 2", "url": "YpgoiNE3dN4", "guest": "Brother Eric Richards", "raw": "Doctrine & Covenants 29 Part 2 • Brother Eric Richards • March 31 - April 6 • Come Follow Me"}
     ],
     "2025-04-13": [
-      {"title": "Missionary work, I can do it in my sleep", "url": "yDed9aXIB3I"},
-      {"title": "Doctrine & Covenants 30-36 - Part 1", "url": "p_GdSb_OoQI"},
-      {"title": "Doctrine & Covenants 30-36 - Part 2", "url": "izKnRjnz7NY"}
+      {"title": "Missionary work, I can do it in my sleep", "url": "yDed9aXIB3I", "guest": "followHIM Favorites", "raw": "Missionary work, I can do it in my sleep • followHIM Favorites • April 7 - 13 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 30-36 - Part 1", "url": "p_GdSb_OoQI", "guest": "Bro. Mark Beecher", "raw": "Doctrine & Covenants 30-36 Part 1 • Bro. Mark Beecher • April 7 - 13 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 30-36 - Part 2", "url": "izKnRjnz7NY", "guest": "Bro. Mark Beecher", "raw": "Doctrine & Covenants 30-36 Part 2 • Bro. Mark Beecher • April 7 - 13 • Come Follow Me"},
+      {"title": "Voices of the Restoration #5", "url": "0DG4FDJiCuY", "guest": "Dr. Gerrit Dirkmaat", "raw": "Voices of the Restoration #5 • Early Saints • Dr. Gerrit Dirkmaat • April 7 - 13 • Come Follow Me"}
     ],
     "2025-04-20": [
-      {"title": "Making Sense of Death's Timing", "url": "3XFvFjwhIHg"},
-      {"title": "Easter - Part 1", "url": "PKs6TpKy6bA"},
-      {"title": "Easter - Part 2", "url": "tiDUMdZYVJc"}
+      {"title": "Making Sense of Death's Timing", "url": "3XFvFjwhIHg", "guest": "followHIM Favorites", "raw": "Making Sense of Death's Timing • followHIM Favorites • April 14 - 20 • Come Follow Me"},
+      {"title": "Easter - Part 1", "url": "PKs6TpKy6bA", "guest": "Courtney Rich", "raw": "Easter Part 1 • Courtney Rich • April 14-20 • Come Follow Me"},
+      {"title": "Easter - Part 2", "url": "tiDUMdZYVJc", "guest": "Courtney Rich", "raw": "Easter Part 2 • Courtney Rich • April 14-20 • Come Follow Me"}
     ],
     "2025-04-27": [
-      {"title": "The Parable of the Blue Microwave", "url": "E1A7xubsRQI"},
-      {"title": "D&C 37-40 - Part 1", "url": "u0c7Uo67rjY"},
-      {"title": "D&C 37-40 - Part 2", "url": "z-UDmt3mt0g"}
+      {"title": "The Parable of the Blue Microwave", "url": "E1A7xubsRQI", "guest": "followHIM Favorites", "raw": "The Parable of the Blue Microwave • followHIM Favorites • April 21-27 • Come Follow Me"},
+      {"title": "D&C 37-40 - Part 1", "url": "u0c7Uo67rjY", "guest": "Dr. Christopher Jones", "raw": "D&C 37-40 Part 1 • Dr. Christopher Jones • April 21-27 • Come Follow Me"},
+      {"title": "D&C 37-40 - Part 2", "url": "z-UDmt3mt0g", "guest": "Dr. Christopher Jones", "raw": "D&C 37-40 Part 2 • Dr. Christopher Jones • April 21-27 • Come Follow Me"},
+      {"title": "Voices of the Restoration #6", "url": "7Hvtlcd0dAo", "guest": "Dr. Gerrit Dirkmaat", "raw": "Voices of the Restoration #6 • Gathering to Ohio • Dr. Gerrit Dirkmaat • April 21 - 27"}
     ],
     "2025-05-04": [
-      {"title": "Adjusting Your Idle Can Be Exhausting", "url": "PfR_2bvEHpI"},
-      {"title": "D&C 41-44 - Part 1", "url": "UMaQuMkvCPM"},
-      {"title": "D&C 41-44 - Part 2", "url": "_yKdWhAqsrc"}
+      {"title": "Adjusting Your Idle Can Be Exhausting", "url": "PfR_2bvEHpI", "guest": "followHIM Favorites", "raw": "Adjusting Your Idle Can Be Exhausting • followHIM Favorites • April 28 - May 4 • Come Follow Me"},
+      {"title": "D&C 41-44 - Part 1", "url": "UMaQuMkvCPM", "guest": "Dr. Kenneth Alford", "raw": "D&C 41-44 Part 1 • Dr. Kenneth Alford • April 28 - May 4 • Come Follow Me"},
+      {"title": "D&C 41-44 - Part 2", "url": "_yKdWhAqsrc", "guest": "Dr. Kenneth Alford", "raw": "D&C 41-44 Part 2 • Dr. Kenneth Alford • April 28 - May 4 • Come Follow Me"}
     ],
     "2025-05-11": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "Best Golf Shot in the World", "url": "xYNOTpJaFFw", "guest": "followHIM Favorites", "raw": "Best Golf Shot in the World • followHIM Favorites • May 5 - 11 • Come Follow Me"},
+      {"title": "D&C 45 - Part 1", "url": "9CD-27G7wXo", "guest": "Prof. Shima Baughman", "raw": "D&C 45 Part 1 • Prof. Shima Baughman • May 5-11 • Come Follow Me"},
+      {"title": "D&C 45 - Part 2", "url": "_5bMwBiTWuo", "guest": "Prof. Shima Baughman", "raw": "D&C 45 Part 2 • Prof. Shima Baughman • May 5-11 • Come Follow Me"}
     ],
     "2025-05-18": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "Doctrine & Covenants 46-48 - Part 1", "url": "SnhRyb_djHU", "guest": "Prof. Danny Ricks", "raw": "Doctrine & Covenants 46-48 Part 1 • Prof. Danny Ricks • May 12-18 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 46-48 - Part 2", "url": "7vy5wopHZns", "guest": "Prof. Danny Ricks", "raw": "Doctrine & Covenants 46-48 Part 2 • Prof. Danny Ricks • May 12-18 • Come Follow Me"}
     ],
     "2025-05-25": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "Follow the Light on I-15", "url": "MVinFXoE_Vo", "guest": "followHIM Favorites", "raw": "Follow the Light on I-15 • followHIM Favorites • May 19 - 25 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 49-50 - Part 1", "url": "TkcEqmAvCRE", "guest": "Dr. Aaron Franklin", "raw": "Doctrine & Covenants 49-50 Part 1 • Dr. Aaron Franklin • May 19-25 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 49-50 - Part 2", "url": "HA6BrCLGJlo", "guest": "Dr. Aaron Franklin", "raw": "Doctrine & Covenants 49-50 Part 2 • Dr. Aaron Franklin • May 19-25 • Come Follow Me"}
     ],
     "2025-06-01": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "My 370 Mile Mistake", "url": "2D7KevYsu9k", "guest": "followHIM Favorites", "raw": "My 370 Mile Mistake • followHIM Favorites • May 26 - June 1 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 51-57 - Part 1", "url": "_Fwa4LqRBTU", "guest": "Sister Emily Utt", "raw": "Doctrine & Covenants 51-57 Part 1 • Sister Emily Utt • May 26 - June 1 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 51-57 - Part 2", "url": "bGZYFOkHE2M", "guest": "Sister Emily Utt", "raw": "Doctrine & Covenants 51-57 Part 2 • Sister Emily Utt • May 26 - June 1 • Come Follow Me"}
     ],
     "2025-06-08": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "God Has the Earth on TiVo", "url": "7uY-xAeeXYM", "guest": "followHIM Favorites", "raw": "God Has the Earth on TiVo • followHIM Favorites • June 2-8 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 58-59 - Part 1", "url": "oHmpTW_jEbg", "guest": "Sis. Whitney Johnson", "raw": "Doctrine & Covenants 58-59 Part 1 • Sis. Whitney Johnson • June 2-8 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 58-59 - Part 2", "url": "ZpXVVQoClpw", "guest": "Sis. Whitney Johnson", "raw": "Doctrine & Covenants 58-59 Part 2 • Sis. Whitney Johnson • June 2-8 • Come Follow Me"}
     ],
     "2025-06-15": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "The Prank Cycle", "url": "L2lUH8YzocQ", "guest": "followHIM Favorites", "raw": "The Prank Cycle • followHIM Favorites • June 9-15 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 60-63 - Part 1", "url": "JUwHtXbGPfQ", "guest": "Dr. Scott Esplin", "raw": "Doctrine & Covenants 60-63 Part 1 • Dr. Scott Esplin • June 9-15 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 60-63 - Part 2", "url": "PT-_yzHA2b0", "guest": "Dr. Scott Esplin", "raw": "Doctrine & Covenants 60-63 Part 2 • Dr. Scott Esplin • June 9-15 • Come Follow Me"}
     ],
     "2025-06-22": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "Not Uncle Fred!", "url": "P5wux-iPG3E", "guest": "followHIM Favorites", "raw": "Not Uncle Fred! • followHIM Favorites • June 16 - 22 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 64-66 - Part 1", "url": "x1OQdYdyWr0", "guest": "Dr. Jason Whiting", "raw": "Doctrine & Covenants 64-66 Part 1 • Dr. Jason Whiting • June 16-22 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 64-66 - Part 2", "url": "J3hltfnlpic", "guest": "Dr. Jason Whiting", "raw": "Doctrine & Covenants 64-66 Part 2 • Dr. Jason Whiting • June 16-22 • Come Follow Me"}
     ],
     "2025-06-29": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "Life or Death Laundry Lessons", "url": "5In34LpcAwQ", "guest": "followHIM Favorites", "raw": "Life or Death Laundry Lessons • followHIM Favorites • June 23-29 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 67-70 - Part 1", "url": "qrTRsyAvNxw", "guest": "Brother Peter Vidmar", "raw": "Doctrine & Covenants 67-70 Part 1 • Brother Peter Vidmar • June 23-29 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 67-70 - Part 2", "url": "6UMXaSN9qjA", "guest": "Brother Peter Vidmar", "raw": "Doctrine & Covenants 67-70 Part 2 • Brother Peter Vidmar • June 23-29 • Come Follow Me"}
     ],
     "2025-07-06": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "Called to Swerve", "url": "B-5_nraugE8", "guest": "followHIM Favorites", "raw": "Called to Swerve • followHIM Favorites • June 30-July 6 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 71-75 - Part 1", "url": "0x9_fSGc9GQ", "guest": "Dr. Rosalynde Welch", "raw": "Doctrine & Covenants 71-75 Part 1 • Dr. Rosalynde Welch • June 30 - July 6 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 71-75 - Part 2", "url": "9VtyRW5iEbs", "guest": "Dr. Rosalynde Welch", "raw": "Doctrine & Covenants 71-75 Part 2 • Dr. Rosalynde Welch • June 30 - July 6 • Come Follow Me"}
     ],
     "2025-07-13": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "Enemies to Sisters to Besties", "url": "RJY46JOKkpI", "guest": "followHIM Favorites", "raw": "Enemies to Sisters to Besties • followHIM Favorites • July 7 - 13 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 76 - Part 1", "url": "PcssNkyTZUM", "guest": "Dr. J. Spencer Fluhman", "raw": "Doctrine & Covenants 76 Part 1 • Dr. J. Spencer Fluhman • July 7 - July 13 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 76 - Part 2", "url": "mCk1353sggc", "guest": "Dr. J. Spencer Fluhman", "raw": "Doctrine & Covenants 76 Part 2 • Dr. J. Spencer Fluhman • July 7 - July 13 • Come Follow Me"}
     ],
     "2025-07-20": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "From Mockery to Miracle", "url": "CbqXWLWLobA", "guest": "followHIM Favorites", "raw": "From Mockery to Miracle • followHIM Favorites • July 14 - 20 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 77-80 - Part 1", "url": "6eqEEkLT8yw", "guest": "Dr. Matthew Hinton", "raw": "Doctrine & Covenants 77-80 Part 1 • Dr. Matthew Hinton • July 14 - July 20 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 77-80 - Part 2", "url": "WVWWdOkcVVc", "guest": "Dr. Matthew Hinton", "raw": "Doctrine & Covenants 77-80 Part 2 • Dr. Matthew Hinton • July 14 - July 20 • Come Follow Me"}
     ],
     "2025-07-27": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "When 2nd Place Won the Race", "url": "3bfjOh7KuD0", "guest": "followHIM Favorites", "raw": "When 2nd Place Won the Race • followHIM Favorites • July 21 - 27 • Come Follow Me *"},
+      {"title": "Doctrine & Covenants 81-83 - Part 1", "url": "ipLooXKx410", "guest": "Dr. Eva Witesman", "raw": "Doctrine & Covenants 81-83 Part 1 • Dr. Eva Witesman • July 21-27 • Come Follow Me *"},
+      {"title": "Doctrine & Covenants 81-83 - Part 2", "url": "zl8TLDUk4m4", "guest": "Dr. Eva Witesman", "raw": "Doctrine & Covenants 81-83 Part 2 • Dr. Eva Witesman • July 21-27 • Come Follow Me *"}
     ],
     "2025-08-03": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "I Don't Like Church!", "url": "CgmeDCOwPYI", "guest": "followHIM Favorites", "raw": "I Don't Like Church! • followHIM Favorites • July 28 - August 3 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 84 - Part 1", "url": "C_8JWzqdBEw", "guest": "Dr. Jared Halverson", "raw": "Doctrine & Covenants 84 Part 1 • Dr. Jared Halverson • July 28 - Aug 3 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 84 - Part 2", "url": "Ez2Q1Luc4HE", "guest": "Dr. Jared Halverson", "raw": "Doctrine & Covenants 84 Part 2 • Dr. Jared Halverson • July 28 - Aug 3 • Come Follow Me"}
     ],
     "2025-08-10": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "Choose the Right... Funeral", "url": "tVVPGelRnVc", "guest": "followHIM Favorites", "raw": "Choose the Right... Funeral • followHIM Favorites • August 4-10 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 85-87 - Part 1", "url": "OJE0-7M0t8Q", "guest": "Prof. Robert Freeman", "raw": "Doctrine & Covenants 85-87 Part 1 • Prof. Robert Freeman • Aug 4 - 10 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 85-87 - Part 2", "url": "yjOQcLrsMmg", "guest": "Prof. Robert Freeman", "raw": "Doctrine & Covenants 85-87 Part 2 • Prof. Robert Freeman • Aug 4 - 10 • Come Follow Me"}
     ],
     "2025-08-17": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "Disney World Gets A Knight Light", "url": "xOJrVSzyrKQ", "guest": "followHIM Favorites", "raw": "Disney World Gets A Knight Light • followHIM Favorites • August 11-17 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 88 - Part 1", "url": "rfW8aBtsP7g", "guest": "Sister Noelle Pikus Pace", "raw": "Doctrine & Covenants 88 Part 1 • Sister Noelle Pikus Pace • Aug 11 - 17 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 88 - Part 2", "url": "p8Q2l-cl0oc", "guest": "Sister Noelle Pikus Pace", "raw": "Doctrine & Covenants 88 Part 2 • Sister Noelle Pikus Pace • Aug 11 - 17 • Come Follow Me"}
     ],
     "2025-08-24": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "John Taylor: No Snuff, No Chains", "url": "8MKyQHzKNoA", "guest": "followHIM Favorites", "raw": "John Taylor: No Snuff, No Chains • followHIM Favorites"},
+      {"title": "Doctrine & Covenants 89-92 - Part 1", "url": "lWT8GlQDYAc", "guest": "Sister Karen Hepworth", "raw": "Doctrine & Covenants 89-92 Part 1 • Sister Karen Hepworth • Aug 18-24 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 89-92 - Part 2", "url": "-aK726NU-5Y", "guest": "Sister Karen Hepworth", "raw": "Doctrine & Covenants 89-92 Part 2 • Sister Karen Hepworth • Aug 18-24 • Come Follow Me"}
     ],
     "2025-08-31": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "ICU (Important Connections Uncovered)", "url": "QA9hCozfl2s", "guest": "followHIM Favorites", "raw": "ICU (Important Connections Uncovered) • followHIM Favorites • August 25-31 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 93 - Part 1", "url": "WEGKTPw8HuY", "guest": "Bro. Steven Lund", "raw": "Doctrine & Covenants 93 Part 1 • Bro. Steven Lund • Aug 25 - 31 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 93 - Part 2", "url": "5cDK4qTTv0U", "guest": "Bro. Steven Lund", "raw": "Doctrine & Covenants 93 Part 2 • Bro. Steven Lund • Aug 25 - 31 • Come Follow Me"}
     ],
     "2025-09-07": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "President Holland's Dream", "url": "VLv8Ox7Sq5o", "guest": "followHIM Favorites", "raw": "President Holland's Dream • followHIM Favorites • September 1-7 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 94-97 - Part 1", "url": "6Tst_60ve7w", "guest": "Bro. Clint Mortensen", "raw": "Doctrine & Covenants 94-97 Part 1 • Bro. Clint Mortensen • Sept 1-7 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 94-97 - Part 2", "url": "sr_66gaWbIA", "guest": "Bro. Clint Mortensen", "raw": "Doctrine & Covenants 94-97 Part 2 • Bro. Clint Mortensen • Sept 1-7 • Come Follow Me"}
     ],
     "2025-09-14": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "Baptism Rocks", "url": "W4sEaBFIs5c", "guest": "followHIM Favorites", "raw": "Baptism Rocks • followHIM Favorites • September 8-14 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 98-101 - Part 1", "url": "ScT0t5_BGuI", "guest": "Dr. Derek Sainsbury", "raw": "Doctrine & Covenants 98-101 Part 1 • Dr. Derek Sainsbury • Sept 8-14 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 98-101 - Part 2", "url": "Qrnf5NUvzwY", "guest": "Dr. Derek Sainsbury", "raw": "Doctrine & Covenants 98-101 Part 2 • Dr. Derek Sainsbury • Sept 8-14 • Come Follow Me"}
     ],
     "2025-09-21": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "I'll Pass Almost Every Penny On To You", "url": "CWHBxW_-OU4", "guest": "followHIM Favorites", "raw": "I'll Pass Almost Every Penny On To You • followHIM Favorites • September 15-21 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 102-105 - Part 1", "url": "Y244pDzjPsQ", "guest": "Dr. Matthew Godfrey", "raw": "Doctrine & Covenants 102-105 Part 1 • Dr. Matthew Godfrey • Sept 15-21 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 102-105 - Part 2", "url": "EVXp3ynQFXw", "guest": "Dr. Matthew Godfrey", "raw": "Doctrine & Covenants 102-105 Part 2 • Dr. Matthew Godfrey • Sept 15-21 • Come Follow Me"},
+      {"title": "Voices of the Restoration #8", "url": "Mb_NA0aqIb0", "guest": "Dr. Gerrit Dirkmaat", "raw": "Voices of the Restoration #8 • Zion's Camp • Dr. Gerrit Dirkmaat • Sept 15-21 • Come Follow Me"}
     ],
     "2025-09-28": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "Get Your Mother and the Marshmallows", "url": "LwiZpCkNKnc", "guest": "followHIM Favorites", "raw": "Get Your Mother and the Marshmallows • followHIM Favorites • Sept 22-28 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 106-108 - Part 1", "url": "GJfEKBCejs4", "guest": "Dr. Brent Top", "raw": "Doctrine & Covenants 106-108 Part 1 • Dr. Brent Top • Sept 22-28 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 106-108 - Part 2", "url": "OX7ry77l94g", "guest": "Dr. Brent Top", "raw": "Doctrine & Covenants 106-108 Part 2 • Dr. Brent Top • Sept 22-28 • Come Follow Me"}
     ],
     "2025-10-05": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "Where Do I Belong?", "url": "yEsI4Oh-Gi4", "guest": "followHIM Favorites", "raw": "Where Do I Belong? • followHIM Favorites • Sept 29 - Oct 5 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 109-110 - Part 1", "url": "PNKlm6BOmOk", "guest": "Dr. Anthony Sweat", "raw": "Doctrine & Covenants 109-110 Part 1 • Dr. Anthony Sweat • Sept 29-Oct 5 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 109-110 - Part 2", "url": "2ZAWnFAPzZ0", "guest": "Dr. Anthony Sweat", "raw": "Doctrine & Covenants 109-110 Part 2 • Dr. Anthony Sweat • Sept 29-Oct 5 • Come Follow Me"},
+      {"title": "Voices of the Restoration #9", "url": "Wp6gA9Kmd70", "guest": "Dr. Gerrit Dirkmaat", "raw": "VOR #9 • Spiritual Manifestations and the Kirtland Temple • Dr. Gerrit Dirkmaat • Sept 29-Oct 5"}
     ],
     "2025-10-12": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "Go! Sports Team, Go!", "url": "jkpViZma6AI", "guest": "followHIM Favorites", "raw": "Go! Sports Team, Go! • followHIM Favorites • Oct 5 - Oct 12 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 111-114 - Part 1", "url": "rT9AUXR40Ak", "guest": "Dr. Susan Black", "raw": "Doctrine & Covenants 111-114 Part 1 • Dr. Susan Black • Oct 6 - Oct 12 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 111-114 - Part 2", "url": "jNQbb-qz9nQ", "guest": "Dr. Susan Black", "raw": "Doctrine & Covenants 111-114 Part 2 • Dr. Susan Black • Oct 6 - Oct 12 • Come Follow Me"}
     ],
     "2025-10-19": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "Faith Paid My Tuition", "url": "1nhRfVyaIqI", "guest": "followHIM Favorites", "raw": "Faith Paid My Tuition • followHIM Favorites • October 13-19 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 115-120 - Part 1", "url": "TXKS2FSCY28", "guest": "Dr. Alex Baugh", "raw": "Doctrine & Covenants 115-120 Part 1 • Dr. Alex Baugh • Oct 13 - Oct 19 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 115-120 - Part 2", "url": "8M_z0z0JVdU", "guest": "Dr. Alex Baugh", "raw": "Doctrine & Covenants 115-120 Part 2 • Dr. Alex Baugh • Oct 13 - Oct 19 • Come Follow Me"}
     ],
     "2025-10-26": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "Broken, but Not Down", "url": "mTbw5uiKvhQ", "guest": "followHIM Favorites", "raw": "Broken, but Not Down • followHIM Favorites • October 20-26 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 121-123 - Part 1", "url": "ZbxE0Fzsed4", "guest": "Dr. David Holland", "raw": "Doctrine & Covenants 121-123 Part 1 • Dr. David Holland • Oct 20 - Oct 26 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 121-123 - Part 2", "url": "zcGqYwKkYCs", "guest": "Dr. David Holland", "raw": "Doctrine & Covenants 121-123 Part 2 • Dr. David Holland • Oct 20 - Oct 26 • Come Follow Me"},
+      {"title": "Voices of the Restoration #10", "url": "pyu3IdC3Ejk", "guest": "Dr. Gerrit Dirkmaat", "raw": "Voices of the Restoration #10 • Liberty Jail • Dr. Gerrit Dirkmaat • Oct 20-26 • Come Follow Me"}
     ],
     "2025-11-02": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "Two Inches. One Decision.", "url": "PZOPL9xNakI", "guest": "followHIM Favorites", "raw": "Two Inches. One Decision. • followHIM Favorites • October 27 - November 2 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 124 - Part 1", "url": "q8qgF43WlVY", "guest": "Dr. Liz Darger", "raw": "Doctrine & Covenants 124 Part 1 • Dr. Liz Darger • Oct 27 - Nov 2 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 124 - Part 2", "url": "unp8DctSVRc", "guest": "Dr. Liz Darger", "raw": "Doctrine & Covenants 124 Part 2 • Dr. Liz Darger • Oct 27 - Nov 2 • Come Follow Me"},
+      {"title": "Voices of the Restoration #11", "url": "q8CSEMP2w4o", "guest": "The Relief Society", "raw": "Voices of the Restoration #11 • The Relief Society • Dr. Gerrit Dirkmaat • Oct 27-Nov 2 •"}
     ],
     "2025-11-09": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
-    ],
-    "2025-11-16": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
-    ],
-    "2025-11-23": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
-    ],
-    "2025-11-30": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
-    ],
-    "2025-12-07": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
-    ],
-    "2025-12-14": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
-    ],
-    "2025-12-21": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
-    ],
-    "2025-12-28": [
-      {"title": "", "url": ""},
-      {"title": "", "url": ""},
-      {"title": "", "url": ""}
+      {"title": "The Name that Found Her", "url": "vQHNntug3vA", "guest": "followHIM Favorites", "raw": "The Name that Found Her • followHIM Favorites • November 3-9 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 125-128 - Part 1", "url": "7cyLDr3RF2M", "guest": "Dr. Jordan Watkins", "raw": "Doctrine & Covenants 125-128 Part 1 • Dr. Jordan Watkins • November 3-7 • Come Follow Me"},
+      {"title": "Doctrine & Covenants 125-128 - Part 2", "url": "kAtX41UogZY", "guest": "Dr. Jordan Watkins", "raw": "Doctrine & Covenants 125-128 Part 2 • Dr. Jordan Watkins • November 3-9 • Come Follow Me"},
+      {"title": "Voices of the Restoration #12", "url": "A_xZw6Qw5No", "guest": "Dr. Gerrit Dirkmaat", "raw": "Voices of the Restoration #12 • Baptism for Our Ancestors • Dr. Gerrit Dirkmaat • Nov 3 - 9"}
     ]
   }
 }

@@ -16,8 +16,11 @@ const Lesson = () => {
           <div className="container-title">Come Follow Me Lesson</div>
           <div className="container-body">
             <span className="container-value">
-              <a href={link} target="_blank" rel="noopener noreferrer" >
-                {title} - <i>{description}</i>
+              <a className="come-follow-me-link" href={link} target="_blank" rel="noopener noreferrer" >
+                <div className="cfm-title">{title}</div>
+                <div className="cfm-description">
+                  {description}
+                </div>
               </a>
             </span>
           </div>

@@ -2,6 +2,7 @@
 
 import React from "react";
 import { useAppState } from "@/state/AppStore";
+import Spacer from "@/components/Spacer";
 
 const Answer = () => {
   function capFirst(str) {
@@ -10,14 +11,13 @@ const Answer = () => {
   }
 
   const state = useAppState();
-  let position = capFirst(state?.view?.sundayWeekCount);
-  if (position === 'Gc') {
-    position = '';
-  }
+  
+  const isGeneralConference = state?.view?.sundayWeekCount === 'gc';
+  const position = (isGeneralConference) ? 'First' : capFirst(state?.view?.sundayWeekCount);
 
   const PastAnswer = () => {
     return (
-      <div className="text-m">
+      <div className="text-l">
         <b>{position} Sunday</b> was <b>{state?.view?.sundayClassroom}</b>
       </div>
     );
@@ -25,13 +25,15 @@ const Answer = () => {
 
   const FutureAnswer = () => {
     return (
-      <div className="text-m">
+      <div className="text-l">
         <b>{position} Sunday</b> will be <b>{state?.view?.sundayClassroom}</b>
       </div>
     );
   }
 
   const CurrentAnswer = () => {
+    let retAnswer = '';
+
     function getMiddleWords(d) {
       let ret = '';
       if (d === 0 || d === 7) {
@@ -55,8 +57,12 @@ const Answer = () => {
     const endWords = (state?.view?.sundayOffset === 0 || state?.view?.sundayOffset === 7) ? 'is' : `it will be`;
     const iswill = getIsWill(state?.view?.sundayOffset);
 
-    return (
-      <div className="text-m">
+    return (isGeneralConference) ? (
+      <div className="text-l">
+        {startWords} <b>{middleWords}</b> {endWords} the <b>{position} Sunday</b> of the month and {iswill} <b>{state?.view?.sundayClassroom}</b>
+      </div>
+    ) : (
+      <div className="text-l">
         {startWords} <b>{middleWords}</b> {endWords} the <b>{position} Sunday</b> of the month and the second hour {iswill} <b>{state?.view?.sundayClassroom}</b>
       </div>
     );
@@ -67,11 +73,8 @@ const Answer = () => {
   return (hideAnswer) ? null : (
     <div className="row justify-center">
       <div className="card">
-        <h1 className="text-xxxl">{(state?.view?.isSundaySchool) ? 'YES' : 'NO'}</h1>
-        <div>
-          <br></br>
-          <br></br>
-        </div>
+        <h1 className="text-answer">{(state?.view?.isSundaySchool) ? 'YES' : 'NO'}</h1>
+        <Spacer />
         { state?.view?.isCurrentWeek === 'current' && <CurrentAnswer /> }
         { state?.view?.isCurrentWeek === 'future' && <FutureAnswer /> }
         { state?.view?.isCurrentWeek === 'past' && <PastAnswer /> }

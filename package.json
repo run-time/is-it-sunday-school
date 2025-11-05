@@ -7,7 +7,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "podcast-data": "node scripts/podcast-data.js"
   },
   "dependencies": {
     "firebase": "^11.1.0",

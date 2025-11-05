@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
-
 :root {
   --background: #ffffff;
   --background-light: #afafaf;
@@ -169,9 +167,9 @@ a:hover {
 }
 
 .text-answer {
-  font-family: "Shadows Into Light", sans-serif;
+  font-family: sans-serif;
   font-size: 12em;
-  font-weight: 700;
+  font-weight: 900;
   line-height: 1.2em;
 }
 

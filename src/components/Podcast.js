@@ -20,19 +20,26 @@ const Podcast = () => {
       <div className="row justify-center">
         <div className="card">
           <div className="container">
-            <div className="container-title">followHIM Podcast</div>
+            <div className="container-title">followHIM Podcasts</div>
             <div className="container-body">
-              <ul className="container-list">
+              <div className="podcast-links-container">
                 {links.map((link, i) => (
-                  link.url !== "" && <li key={i}>
-                    <span className="container-value">
-                      <a key={i} href={`https://youtu.be/${link.url}`} target="_blank" rel="noopener noreferrer" >
-                        {link.title}
-                      </a>
-                    </span>
-                  </li>
+                  link.url !== "" && (
+                    <a 
+                      key={i} 
+                      href={`https://youtu.be/${link.url}`} 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="podcast-link"
+                    >
+                      <div>{link.title}</div>
+                      <div className="podcast-link-guest">
+                        {link.guest}
+                      </div>
+                    </a>
+                  )
                 ))}
-              </ul>
+              </div>
             </div>
           </div>
         </div>

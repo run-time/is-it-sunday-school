@@ -7,6 +7,7 @@ import Header from "@/components/Header";
 import Answer from "@/components/Answer";
 import Lesson from "@/components/Lesson";
 import Podcast from "@/components/Podcast";
+import Spacer from "@/components/Spacer";
 
 const Page = () => {
   return (
@@ -14,10 +15,13 @@ const Page = () => {
         <FirebaseReader />
         <Header />
         <Answer />
+        <Spacer />
         <Lesson />
+        <Spacer />
         <Podcast />
       </div>
   );
 };
 
 export default Page;
+

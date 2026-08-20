@@ -16,9 +16,10 @@ const firebaseConfig = {
   appId: process.env.NEXT_PUBLIC_FIREBASE_APP_ID
 };
 
-const app = initializeApp(firebaseConfig);
-const db = getDatabase(app);
-const auth = getAuth();
+const isBrowser = typeof window !== "undefined";
+const app = isBrowser ? initializeApp(firebaseConfig) : null;
+const db = app ? getDatabase(app) : null;
+const auth = app ? getAuth(app) : null;
 
 const backups = {
   2023: data2023[2023],
@@ -39,7 +40,7 @@ const normalizeData = (value) => {
   return value;
 };
 
-const authReady = typeof window === 'undefined'
+const authReady = !isBrowser
   ? Promise.resolve(null)
   : fetch('/api/firebase-token')
   .then((response) => {

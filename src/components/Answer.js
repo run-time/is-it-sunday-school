@@ -4,7 +4,7 @@ import React from "react";
 import { useAppState } from "@/state/AppStore";
 import Spacer from "@/components/Spacer";
 
-const Answer = () => {
+const Answer = ({ hideAnswer = false, trimDescription = false }) => {
   function capFirst(str) {
     const ret = str?.charAt(0).toUpperCase() + str?.slice(1) || '';
     return ret;
@@ -57,7 +57,7 @@ const Answer = () => {
     const endWords = (state?.view?.sundayOffset === 0 || state?.view?.sundayOffset === 7) ? 'is' : `it will be`;
     const iswill = getIsWill(state?.view?.sundayOffset);
 
-    return (isGeneralConference) ? (
+    return (isGeneralConference || trimDescription) ? (
       <div className="text-l">
         {startWords} <b>{middleWords}</b> {endWords} the <b>{position} Sunday</b> of the month and {iswill} <b>{state?.view?.sundayClassroom}</b>
       </div>
@@ -68,12 +68,12 @@ const Answer = () => {
     );
   }
 
-  const hideAnswer = !state?.view?.dateKey;
+  const shouldHideAnswer = !state?.view?.dateKey;
   
-  return (hideAnswer) ? null : (
+  return (shouldHideAnswer) ? null : (
     <div className="row justify-center">
       <div className="card">
-        <h1 className="text-answer">{(state?.view?.isSundaySchool) ? 'YES' : 'NO'}</h1>
+        {!hideAnswer && <h1 className="text-answer">{(state?.view?.isSundaySchool) ? 'YES' : 'NO'}</h1>}
         <Spacer />
         { state?.view?.isCurrentWeek === 'current' && <CurrentAnswer /> }
         { state?.view?.isCurrentWeek === 'future' && <FutureAnswer /> }

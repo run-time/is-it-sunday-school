@@ -38,7 +38,13 @@ const appReducer = (state, action) => {
         break;
       }
 
-      change = { ...change, view: { ...values }, data: { ...action.payload.data.data }, podcast: { ...action.payload.data.podcast } };
+      change = {
+        ...change,
+        view: { ...values },
+        data: { ...action.payload.data.data },
+        conferences: { ...action.payload.data.conferences },
+        podcast: { ...action.payload.data.podcast },
+      };
 
       if (state?.settings?.debug) {
         console.log("--------------------");

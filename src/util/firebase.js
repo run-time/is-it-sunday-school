@@ -34,7 +34,11 @@ const getDbBackup = (year) => backups[year] || backups[2026];
 
 const normalizeData = (value) => {
   if (value?.lessons) {
-    return { data: value.lessons, podcast: value.podcasts || value.podcast || {} };
+    return {
+      data: value.lessons,
+      conferences: value.conferences || {},
+      podcast: value.podcasts || value.podcast || {},
+    };
   }
 
   return value;

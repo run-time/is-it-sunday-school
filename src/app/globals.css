@@ -136,6 +136,78 @@ a:hover {
   text-align: left;
 }
 
+.conference-talks {
+  font-size: 22px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.new-mode-section-title {
+  font-size: 50px;
+  font-weight: bold;
+  line-height: 1.2;
+  margin: 16px 0 8px;
+  text-align: center;
+}
+
+.conference-session {
+  border-bottom: 1px solid #dadada;
+  padding: 8px 0;
+}
+
+.conference-session summary {
+  cursor: pointer;
+  font-weight: bold;
+  list-style: none;
+}
+
+.conference-session summary::-webkit-details-marker {
+  display: none;
+}
+
+.conference-session-summary {
+  align-items: center;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.conference-session-chevron {
+  display: block;
+  flex: 0 0 24px;
+  height: 26px;
+  position: relative;
+  width: 24px;
+}
+
+.conference-session-chevron svg {
+  left: 50%;
+  position: absolute;
+  top: 50%;
+  fill: currentColor;
+  height: 43px;
+  transform: translate(-50%, -50%) scale(0.35);
+  transform-origin: center;
+  transition: transform 200ms ease;
+  width: 66px;
+}
+
+.conference-session[open] .conference-session-chevron svg {
+  transform: translate(-50%, calc(-50% - 5px)) rotate(90deg) scale(0.35);
+}
+
+.conference-session-talks {
+  padding-top: 4px;
+}
+
+.conference-talk {
+  padding: 8px 0;
+}
+
+.conference-talk + .conference-talk {
+  border-top: 1px solid #dadada;
+}
+
 .light {
   color: #888;
 }

@@ -16,7 +16,7 @@ function FirebaseReader() {
     if (data && !state?.data?.data) {
       dispatch({ type: "INITIAL_LOAD", payload: { key: calcNextSunday, data } });
     }
-  }, [data]);
+  }, [calcNextSunday, data, dispatch, state?.data?.data]);
 
   useEffect(() => {
     let unsubscribe = () => {};
@@ -53,7 +53,7 @@ function FirebaseReader() {
     if (state.data && state?.settings?.debug) {
       console.log('state.data is now populated:', state);
     }
-  }, [state.data]);
+  }, [state]);
 
   return null;
 }

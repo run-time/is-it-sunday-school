@@ -1,4 +1,4 @@
-import { firebaseAdminAuth } from '@/util/firebaseAdmin';
+import { getFirebaseAdminAuth } from '@/util/firebaseAdmin';
 
 export default async function handler(req, res) {
   if (req.method !== 'GET') {
@@ -13,7 +13,7 @@ export default async function handler(req, res) {
 
   try {
     res.setHeader('Cache-Control', 'no-store');
-    const customToken = await firebaseAdminAuth.createCustomToken(uid);
+    const customToken = await getFirebaseAdminAuth().createCustomToken(uid);
     return res.status(200).json({ customToken });
   } catch (error) {
     console.error('Error creating Firebase custom token:', error);

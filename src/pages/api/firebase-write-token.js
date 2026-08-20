@@ -1,5 +1,5 @@
 import { timingSafeEqual } from 'node:crypto';
-import { firebaseAdminAuth } from '@/util/firebaseAdmin';
+import { getFirebaseAdminAuth } from '@/util/firebaseAdmin';
 
 function matchesSecret(providedSecret, configuredSecret) {
   if (!providedSecret || !configuredSecret) {
@@ -34,7 +34,7 @@ export default async function handler(req, res) {
 
   try {
     res.setHeader('Cache-Control', 'no-store');
-    const customToken = await firebaseAdminAuth.createCustomToken(uid);
+    const customToken = await getFirebaseAdminAuth().createCustomToken(uid);
     return res.status(200).json({ customToken });
   } catch (error) {
     console.error('Error creating Firebase write custom token:', error);

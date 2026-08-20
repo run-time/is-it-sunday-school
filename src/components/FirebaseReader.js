@@ -2,12 +2,13 @@
 
 import { useState, useEffect } from 'react';
 import { useAppDispatch, useAppState } from "@/state/AppStore";
-import { dbRef, onValue, dbBackup } from '../util/firebase';
+import { authReady, getDbBackup, getDbRef, normalizeData, onValue } from '../util/firebase';
 import { getNextSunday } from "@/util/dateHelpers";
 
 function FirebaseReader() {
-  const [data, setData] = useState(dbBackup);
   const calcNextSunday = getNextSunday();
+  const year = calcNextSunday.slice(0, 4);
+  const [data, setData] = useState(() => normalizeData(getDbBackup(year)));
   const dispatch = useAppDispatch();
   const state = useAppState();
 
@@ -18,20 +19,35 @@ function FirebaseReader() {
   }, [data]);
 
   useEffect(() => {
-    const unsubscribe = onValue(dbRef, (snapshot) => {
-      if (snapshot.exists()) {
-        setData(snapshot.val());
-        if (state?.settings?.debug) {
-          console.log("%cFirebase data loaded", "color: green; font-weight: bold");
-        }
-      } else {
-        setData(dbBackup);
-        console.log("%cFirebase data failed to load (using json backup)", "color: red; font-weight: bold");
+    let unsubscribe = () => {};
+
+    authReady.then((user) => {
+      if (!user) {
+        return;
       }
+
+      unsubscribe = onValue(
+        getDbRef(year),
+        (snapshot) => {
+          if (snapshot.exists()) {
+            const firebaseData = snapshot.val();
+            setData(normalizeData(firebaseData));
+            console.log(`%cFirebase data loaded for ${year}`, "color: green; font-weight: bold");
+            console.log("Firebase JSON data:", firebaseData);
+          } else {
+            setData(normalizeData(getDbBackup(year)));
+            console.log("%cFirebase data failed to load (using json backup)", "color: red; font-weight: bold");
+          }
+        },
+        (error) => {
+          setData(normalizeData(getDbBackup(year)));
+          console.error(`Firebase data read failed (using ${year} json backup): ${error.message}`);
+        }
+      );
     });
 
     return () => unsubscribe();
-  }, []);
+  }, [year]);
 
   useEffect(() => {
     if (state.data && state?.settings?.debug) {

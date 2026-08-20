@@ -3,7 +3,8 @@ import { getPageValues } from '../util/dateHelpers';
 const appSettings = {
   debug: false,
   minSunday: "2024-12-01",
-  maxSunday: "2026-12-27"
+  maxSunday: "2026-12-27",
+  modeSwitchSunday: "2026-08-30"
 };
 
 const appInitialState = {

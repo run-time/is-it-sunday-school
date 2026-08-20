@@ -1,0 +1,154 @@
+{
+  "2024": {
+    "conferences": {},
+    "lessons": {
+      "2024-12-01": {
+        "date": "December 1, 2024",
+        "sundayWeekCount": "first",
+        "lesson": {
+          "title": "Ether 12-15",
+          "description": "By Faith All Things Are Fulfilled",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/48"
+        }
+      },
+      "2024-12-08": {
+        "date": "December 8, 2024",
+        "sundayWeekCount": "second",
+        "lesson": {
+          "title": "Moroni 1-6",
+          "description": "To Keep Them in the Right Way",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/49"
+        }
+      },
+      "2024-12-15": {
+        "date": "December 15, 2024",
+        "sundayWeekCount": "third",
+        "lesson": {
+          "title": "Moroni 7-9",
+          "description": "May Christ Lift Thee Up",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/50"
+        }
+      },
+      "2024-12-22": {
+        "date": "December 22, 2024",
+        "sundayWeekCount": "fourth",
+        "lesson": {
+          "title": "Moroni 10",
+          "description": "Come unto Christ, and Be Perfected in Him",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/51"
+        }
+      },
+      "2024-12-29": {
+        "date": "December 29, 2024",
+        "sundayWeekCount": "fifth",
+        "lesson": {
+          "title": "Christmas",
+          "description": "He Shall Come into the World to Redeem His People",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/52"
+        }
+      }
+    },
+    "podcasts": {
+      "2024-12-01": [
+        {
+          "title": "Cross My Heart and Hope to Live",
+          "url": "m0yxMEBL1m4",
+          "guest": "followHIM Favorites",
+          "raw": "Cross My Heart and Hope to Live • followHIM Favorites • November 25 - December 1 • Come Follow Me"
+        },
+        {
+          "title": "Ether 12-15 - Part 1",
+          "url": "G3wphmqC_fg",
+          "guest": "Dr. Doug Benson",
+          "raw": "Ether 12-15 Part 1 • Dr. Doug Benson • November 25 - December 1 • Come Follow Me"
+        },
+        {
+          "title": "Ether 12-15 - Part 2",
+          "url": "_d4DA9UbksQ",
+          "guest": "Dr. Doug Benson",
+          "raw": "Ether 12-15 Part 2 • Dr. Doug Benson • November 25 - December 1 • Come Follow Me"
+        }
+      ],
+      "2024-12-08": [
+        {
+          "title": "Don't Forget to Remember",
+          "url": "1EWExnQfxPQ",
+          "guest": "followHIM Favorites",
+          "raw": "Don't Forget to Remember • followHIM Favorites • December 2-8 • Come Follow Me"
+        },
+        {
+          "title": "Moroni 1-6 - Part 1",
+          "url": "cxDVm4K6pZM",
+          "guest": "Dr. Shalise Adams",
+          "raw": "Moroni 1-6 Part 1 • Dr. Shalise Adams • December 2-8 • Come Follow Me"
+        },
+        {
+          "title": "Moroni 1-6 - Part 2",
+          "url": "1LxRmL67QFA",
+          "guest": "Dr. Shalise Adams",
+          "raw": "Moroni 1-6 Part 2 • Dr. Shalise Adams • December 2-8 • Come Follow Me"
+        }
+      ],
+      "2024-12-15": [
+        {
+          "title": "Talk Show Truth",
+          "url": "itqEyPiLEVI",
+          "guest": "followHIM Favorites",
+          "raw": "Talk Show Truth • followHIM Favorites • December 9 - 15 • Come Follow Me"
+        },
+        {
+          "title": "Moroni 7-9 - Part 1",
+          "url": "wWR4bCKG6iU",
+          "guest": "Dr. Mark Ogletree",
+          "raw": "Moroni 7-9 Part 1 • Dr. Mark Ogletree • December 9-15 • Come Follow Me"
+        },
+        {
+          "title": "Moroni 7-9 - Part 2",
+          "url": "VkVVP4Ascoc",
+          "guest": "Dr. Mark Ogletree",
+          "raw": "Moroni 7-9 Part 2 • Dr. Mark Ogletree • December 9-15 • Come Follow Me"
+        }
+      ],
+      "2024-12-22": [
+        {
+          "title": "What Are Your Intentions With My Book?",
+          "url": "dCcJEw_C9wc",
+          "guest": "followHIM Favorites",
+          "raw": "What Are Your Intentions With My Book? • followHIM Favorites • December 16 - 22 • Come Follow Me"
+        },
+        {
+          "title": "Moroni 10 - Part 1",
+          "url": "tzI1K8GhKgw",
+          "guest": "Dr. Anthony Sweat",
+          "raw": "Moroni 10 Part 1 • Dr. Anthony Sweat • December 16 - 22 • Come Follow Me"
+        },
+        {
+          "title": "Moroni 10 - Part 2",
+          "url": "Z63ERQbtBz0",
+          "guest": "Dr. Anthony Sweat",
+          "raw": "Moroni 10 Part 2 • Dr. Anthony Sweat • December 16 - 22 • Come Follow Me"
+        }
+      ],
+      "2024-12-29": [
+        {
+          "title": "I Heard the Cow on Christmas Day",
+          "url": "SoXrbcxFunU",
+          "guest": "followHIM Favorites",
+          "raw": "I Heard the Cow on Christmas Day"
+        },
+        {
+          "title": "Christmas - Part 1",
+          "url": "pxZXgrnVr8g",
+          "guest": "President & Sister Meredith",
+          "raw": "Christmas Part 1  • President & Sister Meredith • December 23 - 29 • Come Follow Me"
+        },
+        {
+          "title": "Christmas - Part 2",
+          "url": "zVdMDLvg8zY",
+          "guest": "President & Sister Meredith",
+          "raw": "Christmas Part 2  • President & Sister Meredith • December 23 - 29 • Come Follow Me"
+        }
+      ]
+    }
+  }
+}

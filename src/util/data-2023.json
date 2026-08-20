@@ -1,0 +1,983 @@
+{
+  "2023": {
+    "conferences": {
+      "2023-04": {
+        "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04",
+        "sessions": [
+          {
+            "audio": "https://assets.churchofjesuschrist.org/ec33f79ed0da11ed8013eeeeac1ebd541e2e9632-32k-en.mp3",
+            "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/saturday-morning-session?lang=eng",
+            "talks": [
+              {
+                "audio": "https://assets.churchofjesuschrist.org/df828115d0c511ed87d2eeeeac1eaa5b5af59c5d-32k-en.mp3",
+                "author": "Gary E. Stevenson",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/11stevenson?lang=eng",
+                "title": "The Greatest Easter Story Ever Told"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/7a1681f4d0ca11ed9968eeeeac1e38f176aa4ddd-32k-en.m4a",
+                "author": "Bonnie H. Cordon",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/12cordon?lang=eng",
+                "title": "Never Give Up an Opportunity to Testify of Christ"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/c62291f1d0d111ed87d2eeeeac1eaa5b1206ad88-32k-en.mp3",
+                "author": "Carl B. Cook",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/13cook?lang=eng",
+                "title": "Just Keep Going—with Faith"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/e7de9306d0cd11ed9899eeeeac1e6af91d0d5c4d-32k-en.mp3",
+                "author": "Gerrit W. Gong",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/14gong?lang=eng",
+                "title": "Ministering"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/be668932d0cc11ed81e0eeeeac1eaba8c1b26dc2-32k-en.mp3",
+                "author": "Quentin L. Cook",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/15cook?lang=eng",
+                "title": "Safely Gathered Home"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/546aac56d19611ed8ed1eeeeac1eab88135b1ba1-32k-en.mp3",
+                "author": "Allen D. Haynie",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/16haynie?lang=eng",
+                "title": "A Living Prophet for the Latter Days"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/aab5c75bd0d311ed9108eeeeac1e2136c57360e4-32k-en.mp3",
+                "author": "Henry B. Eyring",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/17eyring?lang=eng",
+                "title": "Finding Personal Peace"
+              }
+            ],
+            "title": "Saturday Morning Session"
+          },
+          {
+            "audio": "https://assets.churchofjesuschrist.org/0ae97b23d0f211ed8b20eeeeac1e5b79a57ac120-32k-en.mp3",
+            "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/saturday-afternoon-session?lang=eng",
+            "talks": [
+              {
+                "audio": "https://assets.churchofjesuschrist.org/32b8cd15d0ea11ed8ed1eeeeac1eab88d746ee3e-32k-en.mp3",
+                "author": "Dallin H. Oaks",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/21oaks?lang=eng",
+                "title": "Sustaining of General Authorities, Area Seventies, and General Officers"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/847d0076d0eb11edb657eeeeac1e77678b77b8f9-32k-en.mp3",
+                "author": "Jared B. Larson",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/22larson?lang=eng",
+                "title": "Church Auditing Department Report, 2022"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/cf20676fd0ec11ed9ac3eeeeac1e85e2e21aaf54-32k-en.m4a",
+                "author": "Dale G. Renlund",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/23renlund?lang=eng",
+                "title": "Accessing God’s Power through Covenants"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/f883f443d1b011edb291eeeeac1e308acb7e35e4-32k-en.m4a",
+                "author": "Peter F. Meurs",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/24meurs?lang=eng",
+                "title": "He Could Heal Me!"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/b4da8d68d0ea11ed8cfbeeeeac1e7dce6a75c581-32k-en.mp3",
+                "author": "Randall K. Bennett",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/25bennett?lang=eng",
+                "title": "Your Patriarchal Blessing—Inspired Direction from Heavenly Father"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/4fd51b7fd0f311ed8ed1eeeeac1eab887608809f-32k-en.mp3",
+                "author": "Craig C. Christensen",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/26christensen?lang=eng",
+                "title": "“There Can Be Nothing So Exquisite and Sweet as Was My Joy”"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/9c23a920d0ee11ed8283eeeeac1e8d037b08a026-32k-en.m4a",
+                "author": "Evan A. Schmutz",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/27schmutz?lang=eng",
+                "title": "Trusting the Doctrine of Christ"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/2e94223dd1b111ed8f0beeeeac1eee9018e8ce5c-32k-en.mp3",
+                "author": "Benjamín De Hoyos",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/28de-hoyos?lang=eng",
+                "title": "The Work of the Temple and Family History—One and the Same Work"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/7fa78af3d0e811eda4e6eeeeac1e02a883578e1e-32k-en.mp3",
+                "author": "Dieter F. Uchtdorf",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/29uchtdorf?lang=eng",
+                "title": "Jesus Christ Is the Strength of Parents"
+              }
+            ],
+            "title": "Saturday Afternoon Session"
+          },
+          {
+            "audio": "https://assets.churchofjesuschrist.org/3677840fd10411ed8ed1eeeeac1eab883c84c731-32k-en.mp3",
+            "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/saturday-evening-session?lang=eng",
+            "talks": [
+              {
+                "audio": "https://assets.churchofjesuschrist.org/bb5c052fd1b111eda1cfeeeeac1ebd73918cee31-32k-en.mp3",
+                "author": "Mark A. Bragg",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/31bragg?lang=eng",
+                "title": "Christlike Poise"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/9d4f55f8d10411ed89b6eeeeac1e024629e8dad6-32k-en.m4a",
+                "author": "Milton Camargo",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/32camargo?lang=eng",
+                "title": "Focus on Jesus Christ"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/ec2de24ed1b111edae09eeeeac1e9c11a5d0bcce-32k-en.m4a",
+                "author": "K. Brett Nattress",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/33nattress?lang=eng",
+                "title": "Have I Truly Been Forgiven?"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/385df927d1b211edb713eeeeac1ec64e127b0e9e-32k-en.mp3",
+                "author": "Juan A. Uceda",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/34uceda?lang=eng",
+                "title": "The Lord Jesus Christ Teaches Us to Minister"
+              }
+            ],
+            "title": "Saturday Evening Session"
+          },
+          {
+            "audio": "https://assets.churchofjesuschrist.org/df320dfcd1a211ed9b81eeeeac1ebedd647b7c58-32k-en.mp3",
+            "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/sunday-morning-session?lang=eng",
+            "talks": [
+              {
+                "audio": "https://assets.churchofjesuschrist.org/62b47a4fd1a411ed9ac3eeeeac1e85e293ef1bd8-32k-en.mp3",
+                "author": "D. Todd Christofferson",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/41christofferson?lang=eng",
+                "title": "One in Christ"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/64df1c12d19c11ed8a7feeeeac1ec139bc327399-32k-en.mp3",
+                "author": "Camille N. Johnson",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/42johnson?lang=eng",
+                "title": "Jesus Christ Is Relief"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/ccdc6dfed18f11ed85e2eeeeac1ebd48381760aa-32k-en.mp3",
+                "author": "Ulisses Soares",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/43soares?lang=eng",
+                "title": "Followers of the Prince of Peace"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/1db67d8ed19311edb7feeeeeac1eee9ecc1426e9-32k-en.mp3",
+                "author": "Kazuhiko Yamashita",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/44yamashita?lang=eng",
+                "title": "When to Receive Your Patriarchal Blessing"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/2ba39438d19b11ed91d5eeeeac1ec648b784735e-32k-en.mp3",
+                "author": "Neil L. Andersen",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/45andersen?lang=eng",
+                "title": "My Mind Caught Hold upon This Thought of Jesus Christ"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/fd3feb2ad18a11ed91d5eeeeac1ec648a6a22967-32k-en.mp3",
+                "author": "Kevin R. Duncan",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/46duncan?lang=eng",
+                "title": "A Voice of Gladness!"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/00abd6e3d19411ed89b6eeeeac1e02462729ae29-32k-en.m4a",
+                "author": "Russell M. Nelson",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/47nelson?lang=eng",
+                "title": "Peacemakers Needed"
+              }
+            ],
+            "title": "Sunday Morning Session"
+          },
+          {
+            "audio": "https://assets.churchofjesuschrist.org/7f6d1902d1b711ed87a8eeeeac1e7dc950baf7e2-32k-en.m4a",
+            "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/sunday-afternoon-session?lang=eng",
+            "talks": [
+              {
+                "audio": "https://assets.churchofjesuschrist.org/96279110d1b311ed8623eeeeac1e35e5cfdc95db-32k-en.mp3",
+                "author": "Dallin H. Oaks",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/51oaks?lang=eng",
+                "title": "The Teachings of Jesus Christ"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/7ff9a18ed1b711eda90feeeeac1e8d379d345ae3-32k-en.mp3",
+                "author": "M. Russell Ballard",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/52ballard?lang=eng",
+                "title": "Remember What Matters Most"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/80f53fa5d1b711ed9295eeeeac1eaba252b217e1-32k-en.m4a",
+                "author": "Ronald A. Rasband",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/53rasband?lang=eng",
+                "title": "Hosanna to the Most High God"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/8101c2c5d1b711eda7d2eeeeac1e6ad0003ad1af-32k-en.mp3",
+                "author": "Vern P. Stanfill",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/54stanfill?lang=eng",
+                "title": "The Imperfect Harvest"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/816629e3d1b711eda688eeeeac1e5b6fb7639c5a-32k-en.mp3",
+                "author": "W. Mark Bassett",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/55bassett?lang=eng",
+                "title": "After the Fourth Day"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/823efdb2d1b711ed9704eeeeac1ec12ffef3ba08-32k-en.mp3",
+                "author": "Ahmad S. Corbitt",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/56corbitt?lang=eng",
+                "title": "Do You Know Why I as a Christian Believe in Christ?"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/826152bed1b711edb713eeeeac1ec64ee7ddb395-32k-en.mp3",
+                "author": "David A. Bednar",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/57bednar?lang=eng",
+                "title": "“Abide in Me, and I in You; Therefore Walk with Me”"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/83825325d1b711ed9049eeeeac1ee0a79a743ef9-32k-en.mp3",
+                "author": "Russell M. Nelson",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/04/58nelson?lang=eng",
+                "title": "The Answer Is Always Jesus Christ"
+              }
+            ],
+            "title": "Sunday Afternoon Session"
+          }
+        ],
+        "title": "April 2023 general conference"
+      },
+      "2023-10": {
+        "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10",
+        "sessions": [
+          {
+            "audio": "https://assets.churchofjesuschrist.org/cc0d36b45fc811ee924beeeeac1e4962195cd2d7-32k-en.m4a",
+            "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/saturday-morning-session?lang=eng",
+            "talks": [
+              {
+                "audio": "https://assets.churchofjesuschrist.org/4705b06e601c11ee84e2eeeeac1e37caa14c2af5-32k-en.m4a",
+                "author": "David A. Bednar",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/11bednar?lang=eng",
+                "title": "In the Path of Their Duty"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/59d09a395fd511eeb2c0eeeeac1ec72f5034c5a3-32k-en.mp3",
+                "author": "Amy A. Wright",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/12wright?lang=eng",
+                "title": "Abide the Day in Christ"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/6e7c64685ffb11ee9d04eeeeac1e02dfc1773149-32k-en.mp3",
+                "author": "Robert M. Daines",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/13daines?lang=eng",
+                "title": "Sir, We Would Like to See Jesus"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/fd93b7945fe511eeb789eeeeac1ebedd783b7e8f-32k-en.mp3",
+                "author": "Carlos A. Godoy",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/14godoy?lang=eng",
+                "title": "For the Sake of Your Posterity"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/fbdd96775fd511ee9f4eeeeeac1edf597d0f5bf6-32k-en.mp3",
+                "author": "D. Todd Christofferson",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/15christofferson?lang=eng",
+                "title": "The Sealing Power"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/368422305fe611eebf21eeeeac1e324cce5f1da5-32k-en.mp3",
+                "author": "Ian S. Ardern",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/16ardern?lang=eng",
+                "title": "Love Thy Neighbour"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/2882e63a5fe911eead35eeeeac1e100946fe47a3-32k-en.m4a",
+                "author": "Dallin H. Oaks",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/17oaks?lang=eng",
+                "title": "Kingdoms of Glory"
+              }
+            ],
+            "title": "Saturday Morning Session"
+          },
+          {
+            "audio": "https://assets.churchofjesuschrist.org/59ca64a2601511ee851aeeeeac1e3795c56d6213-32k-en.mp3",
+            "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/saturday-afternoon-session?lang=eng",
+            "talks": [
+              {
+                "audio": "https://assets.churchofjesuschrist.org/0a7d428f605211ee87c3eeeeac1e2efb2fb8f394-32k-en.m4a",
+                "author": "Henry B. Eyring",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/21eyring?lang=eng",
+                "title": "Sustaining of General Authorities, Area Seventies, and General Officers"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/8dc19290606911ee9008eeeeac1ecf627ce99bb6-32k-en.mp3",
+                "author": "Neil L. Andersen",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/22andersen?lang=eng",
+                "title": "Tithing: Opening the Windows of Heaven"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/7bbf8d2e600811ee94bfeeeeac1e13170a61f92b-32k-en.mp3",
+                "author": "Jan E. Newman",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/23newman?lang=eng",
+                "title": "Preserving the Voice of the Covenant People in the Rising Generation"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/9ad7bd00606411ee84e2eeeeac1e37ca6fa3d482-32k-en.mp3",
+                "author": "Joaquin E. Costa",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/24costa?lang=eng",
+                "title": "The Power of Jesus Christ in Our Lives Every Day"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/89d49222606f11ee8f25eeeeac1ee5d5ddc10412-32k-en.mp3",
+                "author": "Gary E. Stevenson",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/25stevenson?lang=eng",
+                "title": "Promptings of the Spirit"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/365ce893605111eebd0ceeeeac1e26be9fe9d7e8-32k-en.m4a",
+                "author": "Yoon Hwan Choi",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/26choi?lang=eng",
+                "title": "Do You Want to Be Happy?"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/212b44e1600911ee83cceeeeac1e6812d331cccc-32k-en.mp3",
+                "author": "Alan T. Phillips",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/27phillips?lang=eng",
+                "title": "God Knows and Loves You"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/1311ae5e607511ee982beeeeac1e5692d61802ef-32k-en.mp3",
+                "author": "Ronald A. Rasband",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/28rasband?lang=eng",
+                "title": "How Great Will Be Your Joy"
+              }
+            ],
+            "title": "Saturday Afternoon Session"
+          },
+          {
+            "audio": "https://assets.churchofjesuschrist.org/aa5565de604411eebd0ceeeeac1e26be26aa6bfc-32k-en.mp3",
+            "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/saturday-evening-session?lang=eng",
+            "talks": [
+              {
+                "audio": "https://assets.churchofjesuschrist.org/cb9acbdd604a11eebffceeeeac1ee0bc10462c17-32k-en.mp3",
+                "author": "Gary B. Sabin",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/31sabin?lang=eng",
+                "title": "Hallmarks of Happiness"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/b3bf8fa2605011eebffceeeeac1ee0bcf12c7f9f-32k-en.mp3",
+                "author": "Joni L. Koch",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/32koch?lang=eng",
+                "title": "Humble to Accept and Follow"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/f7a29247605411ee83cceeeeac1e6812f062901d-32k-en.mp3",
+                "author": "Tamara W. Runia",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/33runia?lang=eng",
+                "title": "Seeing God’s Family through the Overview Lens"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/9290dcbc614c11ee81b6eeeeac1e484400f490eb-32k-en.mp3",
+                "author": "Ulisses Soares",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/34soares?lang=eng",
+                "title": "Brothers and Sisters in Christ"
+              }
+            ],
+            "title": "Saturday Evening Session"
+          },
+          {
+            "audio": "https://assets.churchofjesuschrist.org/e869b051609811eebec3eeeeac1e8d8f2c465572-32k-en.mp3",
+            "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/sunday-morning-session?lang=eng",
+            "talks": [
+              {
+                "audio": "https://assets.churchofjesuschrist.org/2a02a014609611ee851aeeeeac1e3795b9bff454-32k-en.mp3",
+                "author": "M. Russell Ballard",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/41ballard?lang=eng",
+                "title": "Praise to the Man"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/b8c8e3b7609911ee851aeeeeac1e379527927d82-32k-en.mp3",
+                "author": "Emily Belle Freeman",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/42freeman?lang=eng",
+                "title": "Walking in Covenant Relationship with Christ"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/21565f6d609b11ee8c81eeeeac1e10c9c03fa689-32k-en.m4a",
+                "author": "Adilson de Paula Parrella",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/43parrella?lang=eng",
+                "title": "Bearing Witness of Jesus Christ in Word and Actions"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/3916fc4361fa11eeb12feeeeac1e7ec9e56f58d5-32k-en.m4a",
+                "author": "Quentin L. Cook",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/44cook?lang=eng",
+                "title": "Be Peaceable Followers of Christ"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/34d175c8609511eeac46eeeeac1e55e9784848fb-32k-en.mp3",
+                "author": "Dieter F. Uchtdorf",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/45uchtdorf?lang=eng",
+                "title": "The Prodigal and the Road That Leads Home"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/703d95f8609211eead35eeeeac1e10090863563b-32k-en.mp3",
+                "author": "W. Christopher Waddell",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/46waddell?lang=eng",
+                "title": "More Than a Hero"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/d2f41d59620b11eeb07eeeeeac1e982836e22bf5-32k-en.mp3",
+                "author": "Henry B. Eyring",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/47eyring?lang=eng",
+                "title": "Our Constant Companion"
+              }
+            ],
+            "title": "Sunday Morning Session"
+          },
+          {
+            "audio": "https://assets.churchofjesuschrist.org/c21202bf60c811ee94ebeeeeac1e4136ea2bb692-32k-en.mp3",
+            "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/sunday-afternoon-session?lang=eng",
+            "talks": [
+              {
+                "audio": "https://assets.churchofjesuschrist.org/b5f2803160c011eebf2beeeeac1e64fe368565d6-32k-en.m4a",
+                "author": "Dale G. Renlund",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/57renlund?lang=eng",
+                "title": "Jesus Christ Is the Treasure"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/3e62ad4760b711ee81b6eeeeac1e48444fed9552-32k-en.m4a",
+                "author": "John C. Pingree Jr.",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/52pingree?lang=eng",
+                "title": "Eternal Truth"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/35754d8360d311eebe74eeeeac1e55d6227d41a6-32k-en.m4a",
+                "author": "Valeri V. Cordón",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/53cordon?lang=eng",
+                "title": "Divine Parenting Lessons"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/440ed47d621211eea727eeeeac1eea8a26ad6d84-32k-en.mp3",
+                "author": "J. Kimo Esplin",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/55esplin?lang=eng",
+                "title": "The Savior’s Healing Power upon the Isles of the Sea"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/42c7adbd60ba11eebe74eeeeac1e55d6938327d7-32k-en.mp3",
+                "author": "Gerrit W. Gong",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/54gong?lang=eng",
+                "title": "Love Is Spoken Here"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/869921bc621211ee8bfbeeeeac1ea3db83fc0bed-32k-en.m4a",
+                "author": "Christophe G. Giraud-Carrier",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/56giraud-carrier?lang=eng",
+                "title": "We Are His Children"
+              },
+              {
+                "audio": "https://assets.churchofjesuschrist.org/7b6851e960b711ee8aefeeeeac1e10fca529c7d9-32k-en.mp3",
+                "author": "Russell M. Nelson",
+                "link": "https://www.churchofjesuschrist.org/study/general-conference/2023/10/51nelson?lang=eng",
+                "title": "Think Celestial!"
+              }
+            ],
+            "title": "Sunday Afternoon Session"
+          }
+        ],
+        "title": "October 2023 general conference"
+      }
+    },
+    "lessons": {
+      "2023-01-01": {
+        "date": "January 1, 2023",
+        "lesson": {
+          "description": "We Are Responsible for Our Own Learning",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/01?lang=eng",
+          "title": "December 26-January 1"
+        },
+        "sundayWeekCount": "first"
+      },
+      "2023-01-08": {
+        "date": "January 8, 2023",
+        "lesson": {
+          "description": "Matthew 1; Luke 1",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/02?lang=eng",
+          "title": "January 2-8"
+        },
+        "sundayWeekCount": "second"
+      },
+      "2023-01-15": {
+        "date": "January 15, 2023",
+        "lesson": {
+          "description": "Matthew 2; Luke 2",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/03?lang=eng",
+          "title": "January 9-15"
+        },
+        "sundayWeekCount": "third"
+      },
+      "2023-01-22": {
+        "date": "January 22, 2023",
+        "lesson": {
+          "description": "John 1",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/04?lang=eng",
+          "title": "January 16-22"
+        },
+        "sundayWeekCount": "fourth"
+      },
+      "2023-01-29": {
+        "date": "January 29, 2023",
+        "lesson": {
+          "description": "Matthew 3; Mark 1; Luke 3",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/05?lang=eng",
+          "title": "January 23-29"
+        },
+        "sundayWeekCount": "fifth"
+      },
+      "2023-02-05": {
+        "date": "February 5, 2023",
+        "lesson": {
+          "description": "Matthew 4; Luke 4-5",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/06?lang=eng",
+          "title": "January 30-February 5"
+        },
+        "sundayWeekCount": "first"
+      },
+      "2023-02-12": {
+        "date": "February 12, 2023",
+        "lesson": {
+          "description": "John 2-4",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/07?lang=eng",
+          "title": "February 6-12"
+        },
+        "sundayWeekCount": "second"
+      },
+      "2023-02-19": {
+        "date": "February 19, 2023",
+        "lesson": {
+          "description": "Matthew 5; Luke 6",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/08?lang=eng",
+          "title": "February 13-19"
+        },
+        "sundayWeekCount": "third"
+      },
+      "2023-02-26": {
+        "date": "February 26, 2023",
+        "lesson": {
+          "description": "Matthew 6-7",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/09?lang=eng",
+          "title": "February 20-26"
+        },
+        "sundayWeekCount": "fourth"
+      },
+      "2023-03-05": {
+        "date": "March 5, 2023",
+        "lesson": {
+          "description": "Matthew 8; Mark 2-4; Luke 7",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/10?lang=eng",
+          "title": "February 27-March 5"
+        },
+        "sundayWeekCount": "first"
+      },
+      "2023-03-12": {
+        "date": "March 12, 2023",
+        "lesson": {
+          "description": "Matthew 9-10; Mark 5; Luke 9",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/11?lang=eng",
+          "title": "March 6-12"
+        },
+        "sundayWeekCount": "second"
+      },
+      "2023-03-19": {
+        "date": "March 19, 2023",
+        "lesson": {
+          "description": "Matthew 11-12; Luke 11",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/12?lang=eng",
+          "title": "March 13-19"
+        },
+        "sundayWeekCount": "third"
+      },
+      "2023-03-26": {
+        "date": "March 26, 2023",
+        "lesson": {
+          "description": "Matthew 13; Luke 8; 13",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/13?lang=eng",
+          "title": "March 20-26"
+        },
+        "sundayWeekCount": "fourth"
+      },
+      "2023-04-02": {
+        "date": "April 2, 2023",
+        "lesson": {
+          "description": "Matthew 14; Mark 6; John 5-6",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/14?lang=eng",
+          "title": "March 27-April 2"
+        },
+        "sundayWeekCount": "first"
+      },
+      "2023-04-09": {
+        "date": "April 9, 2023",
+        "lesson": {
+          "description": "Easter",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/15?lang=eng",
+          "title": "April 3-9"
+        },
+        "sundayWeekCount": "second"
+      },
+      "2023-04-16": {
+        "date": "April 16, 2023",
+        "lesson": {
+          "description": "Matthew 15-17; Mark 7-9",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/16?lang=eng",
+          "title": "April 10-16"
+        },
+        "sundayWeekCount": "third"
+      },
+      "2023-04-23": {
+        "date": "April 23, 2023",
+        "lesson": {
+          "description": "Matthew 18; Luke 10",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/17?lang=eng",
+          "title": "April 17-23"
+        },
+        "sundayWeekCount": "fourth"
+      },
+      "2023-04-30": {
+        "date": "April 30, 2023",
+        "lesson": {
+          "description": "John 7-10",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/18?lang=eng",
+          "title": "April 24-30"
+        },
+        "sundayWeekCount": "first"
+      },
+      "2023-05-07": {
+        "date": "May 7, 2023",
+        "lesson": {
+          "description": "Luke 12-17; John 11",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/19?lang=eng",
+          "title": "May 1-7"
+        },
+        "sundayWeekCount": "second"
+      },
+      "2023-05-14": {
+        "date": "May 14, 2023",
+        "lesson": {
+          "description": "Matthew 19-20; Mark 10; Luke 18",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/20?lang=eng",
+          "title": "May 8-14"
+        },
+        "sundayWeekCount": "third"
+      },
+      "2023-05-21": {
+        "date": "May 21, 2023",
+        "lesson": {
+          "description": "Matthew 21-23; Mark 11; Luke 19-20; John 12",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/21?lang=eng",
+          "title": "May 15-21"
+        },
+        "sundayWeekCount": "fourth"
+      },
+      "2023-05-28": {
+        "date": "May 28, 2023",
+        "lesson": {
+          "description": "Joseph Smith—Matthew 1; Matthew 24-25; Mark 12-13; Luke 21",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/22?lang=eng",
+          "title": "May 22-28"
+        },
+        "sundayWeekCount": "fifth"
+      },
+      "2023-06-04": {
+        "date": "June 4, 2023",
+        "lesson": {
+          "description": "Matthew 26; Mark 14; John 13",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/23?lang=eng",
+          "title": "May 29-June 4"
+        },
+        "sundayWeekCount": "first"
+      },
+      "2023-06-11": {
+        "date": "June 11, 2023",
+        "lesson": {
+          "description": "John 14-17",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/24?lang=eng",
+          "title": "June 5-11"
+        },
+        "sundayWeekCount": "second"
+      },
+      "2023-06-18": {
+        "date": "June 18, 2023",
+        "lesson": {
+          "description": "Luke 22; John 18",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/25?lang=eng",
+          "title": "June 12-18"
+        },
+        "sundayWeekCount": "third"
+      },
+      "2023-06-25": {
+        "date": "June 25, 2023",
+        "lesson": {
+          "description": "Matthew 27; Mark 15; Luke 23; John 19",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/26?lang=eng",
+          "title": "June 19-25"
+        },
+        "sundayWeekCount": "fourth"
+      },
+      "2023-07-02": {
+        "date": "July 2, 2023",
+        "lesson": {
+          "description": "Matthew 28; Mark 16; Luke 24; John 20-21",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/27?lang=eng",
+          "title": "June 26-July 2"
+        },
+        "sundayWeekCount": "first"
+      },
+      "2023-07-09": {
+        "date": "July 9, 2023",
+        "lesson": {
+          "description": "Acts 1-5",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/28?lang=eng",
+          "title": "July 3-9"
+        },
+        "sundayWeekCount": "second"
+      },
+      "2023-07-16": {
+        "date": "July 16, 2023",
+        "lesson": {
+          "description": "Acts 6-9",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/29?lang=eng",
+          "title": "July 10-16"
+        },
+        "sundayWeekCount": "third"
+      },
+      "2023-07-23": {
+        "date": "July 23, 2023",
+        "lesson": {
+          "description": "Acts 10-15",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/30?lang=eng",
+          "title": "July 17-23"
+        },
+        "sundayWeekCount": "fourth"
+      },
+      "2023-07-30": {
+        "date": "July 30, 2023",
+        "lesson": {
+          "description": "Acts 16-21",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/31?lang=eng",
+          "title": "July 24-30"
+        },
+        "sundayWeekCount": "fifth"
+      },
+      "2023-08-06": {
+        "date": "August 6, 2023",
+        "lesson": {
+          "description": "Acts 22-28",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/32?lang=eng",
+          "title": "July 31-August 6"
+        },
+        "sundayWeekCount": "first"
+      },
+      "2023-08-13": {
+        "date": "August 13, 2023",
+        "lesson": {
+          "description": "Romans 1-6",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/33?lang=eng",
+          "title": "August 7-13"
+        },
+        "sundayWeekCount": "second"
+      },
+      "2023-08-20": {
+        "date": "August 20, 2023",
+        "lesson": {
+          "description": "Romans 7-16",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/34?lang=eng",
+          "title": "August 14-20"
+        },
+        "sundayWeekCount": "third"
+      },
+      "2023-08-27": {
+        "date": "August 27, 2023",
+        "lesson": {
+          "description": "1 Corinthians 1-7",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/35?lang=eng",
+          "title": "August 21-27"
+        },
+        "sundayWeekCount": "fourth"
+      },
+      "2023-09-03": {
+        "date": "September 3, 2023",
+        "lesson": {
+          "description": "1 Corinthians 8-13",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/36?lang=eng",
+          "title": "August 28-September 3"
+        },
+        "sundayWeekCount": "first"
+      },
+      "2023-09-10": {
+        "date": "September 10, 2023",
+        "lesson": {
+          "description": "1 Corinthians 14-16",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/37?lang=eng",
+          "title": "September 4-10"
+        },
+        "sundayWeekCount": "second"
+      },
+      "2023-09-17": {
+        "date": "September 17, 2023",
+        "lesson": {
+          "description": "2 Corinthians 1-7",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/38?lang=eng",
+          "title": "September 11-17"
+        },
+        "sundayWeekCount": "third"
+      },
+      "2023-09-24": {
+        "date": "September 24, 2023",
+        "lesson": {
+          "description": "2 Corinthians 8-13",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/39?lang=eng",
+          "title": "September 18-24"
+        },
+        "sundayWeekCount": "fourth"
+      },
+      "2023-10-01": {
+        "date": "October 1, 2023",
+        "lesson": {
+          "description": "Galatians",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/40?lang=eng",
+          "title": "September 25-October 1"
+        },
+        "sundayWeekCount": "first"
+      },
+      "2023-10-08": {
+        "date": "October 8, 2023",
+        "lesson": {
+          "description": "Ephesians",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/41?lang=eng",
+          "title": "October 2-8"
+        },
+        "sundayWeekCount": "second"
+      },
+      "2023-10-15": {
+        "date": "October 15, 2023",
+        "lesson": {
+          "description": "Philippians; Colossians",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/42?lang=eng",
+          "title": "October 9-15"
+        },
+        "sundayWeekCount": "third"
+      },
+      "2023-10-22": {
+        "date": "October 22, 2023",
+        "lesson": {
+          "description": "1 and 2 Thessalonians",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/43?lang=eng",
+          "title": "October 16-22"
+        },
+        "sundayWeekCount": "fourth"
+      },
+      "2023-10-29": {
+        "date": "October 29, 2023",
+        "lesson": {
+          "description": "1 and 2 Timothy; Titus; Philemon",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/44?lang=eng",
+          "title": "October 23-29"
+        },
+        "sundayWeekCount": "fifth"
+      },
+      "2023-11-05": {
+        "date": "November 5, 2023",
+        "lesson": {
+          "description": "Hebrews 1-6",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/45?lang=eng",
+          "title": "October 30-November 5"
+        },
+        "sundayWeekCount": "first"
+      },
+      "2023-11-12": {
+        "date": "November 12, 2023",
+        "lesson": {
+          "description": "Hebrews 7-13",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/46?lang=eng",
+          "title": "November 6-12"
+        },
+        "sundayWeekCount": "second"
+      },
+      "2023-11-19": {
+        "date": "November 19, 2023",
+        "lesson": {
+          "description": "James",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/47?lang=eng",
+          "title": "November 13-19"
+        },
+        "sundayWeekCount": "third"
+      },
+      "2023-11-26": {
+        "date": "November 26, 2023",
+        "lesson": {
+          "description": "1 and 2 Peter",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/48?lang=eng",
+          "title": "November 20-26"
+        },
+        "sundayWeekCount": "fourth"
+      },
+      "2023-12-03": {
+        "date": "December 3, 2023",
+        "lesson": {
+          "description": "1-3 John; Jude",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/49?lang=eng",
+          "title": "November 27-December 3"
+        },
+        "sundayWeekCount": "first"
+      },
+      "2023-12-10": {
+        "date": "December 10, 2023",
+        "lesson": {
+          "description": "Revelation 1-5",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/50?lang=eng",
+          "title": "December 4-10"
+        },
+        "sundayWeekCount": "second"
+      },
+      "2023-12-17": {
+        "date": "December 17, 2023",
+        "lesson": {
+          "description": "Revelation 6-14",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/51?lang=eng",
+          "title": "December 11-17"
+        },
+        "sundayWeekCount": "third"
+      },
+      "2023-12-24": {
+        "date": "December 24, 2023",
+        "lesson": {
+          "description": "Christmas",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/52?lang=eng",
+          "title": "December 18-24"
+        },
+        "sundayWeekCount": "fourth"
+      },
+      "2023-12-31": {
+        "date": "December 31, 2023",
+        "lesson": {
+          "description": "Revelation 15-22",
+          "link": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-individuals-and-families-new-testament-2023/53?lang=eng",
+          "title": "December 25-31"
+        },
+        "sundayWeekCount": "first"
+      }
+    },
+    "podcasts": {
+      "2023-01-02": {
+        "title": "Sacred Grove Shenanigans",
+        "url": "rLJ0Rqk6FoY",
+        "guest": "followHIM Favorites",
+        "raw": "Sacred Grove Shenanigans • followHIM Favorites • December 27 - January 2 • Come Follow Me"
+      }
+    }
+  }
+}

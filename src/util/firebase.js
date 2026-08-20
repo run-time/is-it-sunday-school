@@ -1,32 +1,62 @@
 import { initializeApp } from "firebase/app";
-import { getAuth, signInAnonymously } from "firebase/auth";
+import { getAuth, signInWithCustomToken } from "firebase/auth";
 import { getDatabase, ref, onValue } from "firebase/database";
-import dbBackup from './data.json' assert { type: 'json' };
+import data2023 from './data-2023.json' assert { type: 'json' };
+import data2024 from './data-2024.json' assert { type: 'json' };
+import data2025 from './data-2025.json' assert { type: 'json' };
+import data2026 from './data-2026.json' assert { type: 'json' };
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCXMzDmklCGpAsyppIpAbWZpW0HoK336oU",
-  authDomain: "is-it-sunday-school.firebaseapp.com",
-  databaseURL: "https://is-it-sunday-school-default-rtdb.firebaseio.com/",
-  projectId: "is-it-sunday-school",
-  storageBucket: "is-it-sunday-school.appspot.com",
-  messagingSenderId: "188832935639",
-  appId: "1:188832935639:web:abcd1234efgh5678"
+  apiKey: process.env.NEXT_PUBLIC_FIREBASE_API_KEY,
+  authDomain: process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN,
+  databaseURL: process.env.NEXT_PUBLIC_FIREBASE_DATABASE_URL,
+  projectId: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID,
+  storageBucket: process.env.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: process.env.NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,
+  appId: process.env.NEXT_PUBLIC_FIREBASE_APP_ID
 };
 
 const app = initializeApp(firebaseConfig);
 const db = getDatabase(app);
-const dbRef = ref(db, 'ss');
 const auth = getAuth();
 
-signInAnonymously(auth)
-  .then(() => {
-    console.log('Signed in anonymously');
+const backups = {
+  2023: data2023[2023],
+  2024: data2024[2024],
+  2025: data2025[2025],
+  2026: data2026[2026],
+};
+
+const getDbRef = (year) => ref(db, `data/${year}`);
+
+const getDbBackup = (year) => backups[year] || backups[2026];
+
+const normalizeData = (value) => {
+  if (value?.lessons) {
+    return { data: value.lessons, podcast: value.podcasts || value.podcast || {} };
+  }
+
+  return value;
+};
+
+const authReady = typeof window === 'undefined'
+  ? Promise.resolve(null)
+  : fetch('/api/firebase-token')
+  .then((response) => {
+    if (!response.ok) {
+      throw new Error(`Firebase token request failed: ${response.status}`);
+    }
+
+    return response.json();
+  })
+  .then(({ customToken }) => signInWithCustomToken(auth, customToken))
+  .then(({ user }) => {
+    console.log(`Signed in with read-only UID: ${user.uid}`);
+    return user;
   })
   .catch((error) => {
-    const errorCode = error.code;
-    const errorMessage = error.message;
-
-    console.error(`Error signing in anonymously: ${errorCode} - ${errorMessage}`);
+    console.error(`Firebase custom-token sign-in failed: ${error.message}`);
+    return null;
   });
 
-export { dbBackup, dbRef, onValue };
+export { authReady, getDbBackup, getDbRef, normalizeData, onValue };

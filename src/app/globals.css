@@ -40,10 +40,6 @@ a {
   text-decoration: none;
 }
 
-a:hover {
-  color: #368dda;
-}
-
 .page {
   max-width: 100vw;
   margin: 0;
@@ -100,6 +96,7 @@ a:hover {
 }
 
 .container {
+  min-width: calc(100vw - 300px);
   border-radius: 6px;
   border: 1px solid #dadada;
   box-shadow: 8px 8px 12px -6px rgba(0, 0, 0, 0.2);
@@ -137,9 +134,8 @@ a:hover {
 }
 
 .conference-talks {
-  font-size: 22px;
-  line-height: 1.4;
-  text-align: center;
+  font-size: 2rem;
+  text-align: left;
 }
 
 .new-mode-section-title {
@@ -147,12 +143,11 @@ a:hover {
   font-weight: bold;
   line-height: 1.2;
   margin: 16px 0 8px;
-  text-align: center;
+  text-align: left;
 }
 
 .conference-session {
-  border-bottom: 1px solid #dadada;
-  padding: 8px 0;
+  padding: 12px 0;
 }
 
 .conference-session summary {
@@ -169,7 +164,6 @@ a:hover {
   align-items: center;
   display: flex;
   gap: 8px;
-  justify-content: center;
 }
 
 .conference-session-chevron {
@@ -202,10 +196,19 @@ a:hover {
 
 .conference-talk {
   padding: 8px 0;
+  padding-left: 32px;
 }
 
-.conference-talk + .conference-talk {
-  border-top: 1px solid #dadada;
+.conference-talk a {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #368dda;
+  text-decoration: none;
+}
+
+.conference-talk div {
+  font-size: 1rem;
+  color: #157493;
 }
 
 .light {
@@ -482,12 +485,12 @@ left: 4px;
 .cfm-title {
   color: #368dda;
   text-decoration: none;
-  font-size: 4rem;
+  font-size: 2rem;
   font-weight: bold;
 }
 
 .cfm-description {
-  font-size: 2.4rem;
+  font-size: 1.25rem;
   font-style: italic;
   margin-top: 4px;
   opacity: 0.8;

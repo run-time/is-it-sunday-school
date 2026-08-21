@@ -8,19 +8,21 @@ const NewMode = () => (
   <>
     <div className="row justify-center">
       <div className="card">
-        <h1 className="text-answer">YES</h1>
+        <div className="new-mode-section-title">Sunday School</div>
+        <h2>Come Follow Me Lesson</h2>
       </div>
     </div>
-    <div className="new-mode-section-title">Sunday School</div>
-    <Lesson />
+
+    <Lesson showHeading={false} />
+
     <div className="row justify-center">
       <div className="card">
         <div className="new-mode-section-title">Priesthood &amp; Relief Society</div>
-        <div className="container">
-          <RecentGeneralConferenceTalks />
-        </div>
+        <h2>Recent General Conference Talk</h2>
       </div>
     </div>
+
+    <RecentGeneralConferenceTalks />
   </>
 );
 

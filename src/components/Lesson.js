@@ -4,7 +4,7 @@ import React from "react";
 import { useAppState } from "@/state/AppStore";
 import Line from "@/components/Line";
 
-const Lesson = ({ showHeading = true }) => {
+const Lesson = ({ showHeading = false }) => {
   const state = useAppState();
   const {title, description, link} = state?.view?.lesson || { title: '', description: '', link: '' };
   

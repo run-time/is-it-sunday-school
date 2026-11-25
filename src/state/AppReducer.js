@@ -52,6 +52,27 @@ const appReducer = (state, action) => {
 
       break;
     }
+    case "REFRESH_DATA": {
+      if (!action.payload.data) {
+        console.error("ERROR: No refreshed data returned from FirebaseReader");
+        break;
+      }
+
+      const currentKey = state?.view?.dateKey || action.payload.key;
+      const values = getPageValues(currentKey, action.payload.data.data);
+      if (!values || Object.keys(values).length === 0) {
+        break;
+      }
+
+      change = {
+        ...change,
+        view: { ...values },
+        data: { ...action.payload.data.data },
+        conferences: { ...action.payload.data.conferences },
+        podcast: { ...action.payload.data.podcast },
+      };
+      break;
+    }
     case "NEXT_WEEK": {
       if (state?.settings?.debug) {
         console.log("--------------------");

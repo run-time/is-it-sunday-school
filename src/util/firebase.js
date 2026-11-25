@@ -1,6 +1,6 @@
 import { initializeApp } from "firebase/app";
 import { getAuth, signInWithCustomToken } from "firebase/auth";
-import { getDatabase, ref, onValue } from "firebase/database";
+import { get, getDatabase, ref } from "firebase/database";
 import data2023 from './data-2023.json' assert { type: 'json' };
 import data2024 from './data-2024.json' assert { type: 'json' };
 import data2025 from './data-2025.json' assert { type: 'json' };
@@ -20,6 +20,8 @@ const isBrowser = typeof window !== "undefined";
 const app = isBrowser ? initializeApp(firebaseConfig) : null;
 const db = app ? getDatabase(app) : null;
 const auth = app ? getAuth(app) : null;
+const cacheDuration = 30 * 24 * 60 * 60 * 1000;
+const getCacheKey = (year) => `firebase-data-${year}`;
 
 const backups = {
   2023: data2023[2023],
@@ -31,6 +33,63 @@ const backups = {
 const getDbRef = (year) => ref(db, `data/${year}`);
 
 const getDbBackup = (year) => backups[year] || backups[2026];
+
+const isUsableDbData = (data) => {
+  if (!data || typeof data !== "object" || Array.isArray(data)) {
+    return false;
+  }
+
+  const lessons = data.lessons;
+  if (lessons && typeof lessons === "object" && !Array.isArray(lessons)) {
+    return Object.keys(lessons).length > 0;
+  }
+
+  return Object.keys(data).some((key) => /^\d{4}-\d{2}-\d{2}$/.test(key));
+};
+
+const getCachedDbData = (year) => {
+  if (!isBrowser) {
+    return null;
+  }
+
+  try {
+    const cachedData = localStorage.getItem(getCacheKey(year));
+    if (!cachedData) {
+      return null;
+    }
+
+    const cache = JSON.parse(cachedData);
+    if (
+      !cache ||
+      !isUsableDbData(cache.data) ||
+      !Number.isFinite(cache.fetchedAt) ||
+      !Number.isFinite(cache.lastCheckedAt)
+    ) {
+      console.warn(`Firebase local cache for ${year} is invalid`);
+      return null;
+    }
+
+    return cache;
+  } catch (error) {
+    console.warn(`Firebase local cache read failed: ${error.message}`);
+    return null;
+  }
+};
+
+const saveCachedDbData = (year, cache) => {
+  if (!isBrowser) {
+    return;
+  }
+
+  try {
+    localStorage.setItem(getCacheKey(year), JSON.stringify(cache));
+  } catch (error) {
+    console.warn(`Firebase local cache write failed: ${error.message}`);
+  }
+};
+
+const isDbCacheRefreshDue = (cache, now = Date.now()) =>
+  !cache || now - cache.lastCheckedAt >= cacheDuration;
 
 const normalizeData = (value) => {
   if (value?.lessons) {
@@ -44,24 +103,43 @@ const normalizeData = (value) => {
   return value;
 };
 
-const authReady = !isBrowser
-  ? Promise.resolve(null)
-  : fetch('/api/firebase-token')
-  .then((response) => {
-    if (!response.ok) {
-      throw new Error(`Firebase token request failed: ${response.status}`);
-    }
+let authReady;
+const getAuthReady = () => {
+  if (!isBrowser) {
+    return Promise.resolve(null);
+  }
 
-    return response.json();
-  })
-  .then(({ customToken }) => signInWithCustomToken(auth, customToken))
-  .then(({ user }) => {
-    console.log(`Signed in with read-only UID: ${user.uid}`);
-    return user;
-  })
-  .catch((error) => {
-    console.error(`Firebase custom-token sign-in failed: ${error.message}`);
-    return null;
-  });
+  if (!authReady) {
+    authReady = fetch('/api/firebase-token')
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error(`Firebase token request failed: ${response.status}`);
+        }
 
-export { authReady, getDbBackup, getDbRef, normalizeData, onValue };
+        return response.json();
+      })
+      .then(({ customToken }) => signInWithCustomToken(auth, customToken))
+      .then(({ user }) => {
+        console.log(`Signed in with read-only UID: ${user.uid}`);
+        return user;
+      })
+      .catch((error) => {
+        console.error(`Firebase custom-token sign-in failed: ${error.message}`);
+        return null;
+      });
+  }
+
+  return authReady;
+};
+
+export {
+  get,
+  getAuthReady,
+  getCachedDbData,
+  getDbBackup,
+  getDbRef,
+  isDbCacheRefreshDue,
+  isUsableDbData,
+  normalizeData,
+  saveCachedDbData,
+};

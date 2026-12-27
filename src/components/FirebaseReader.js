@@ -16,7 +16,11 @@ import {
 import { getNextSunday } from "@/util/dateHelpers";
 
 function FirebaseReader() {
-  const calcNextSunday = getNextSunday();
+  const rawNextSunday = getNextSunday();
+  const calcNextSunday =
+    rawNextSunday instanceof Date
+      ? rawNextSunday.toISOString().slice(0, 10)
+      : String(rawNextSunday ?? '');
   const year = calcNextSunday.slice(0, 4);
   const dispatch = useAppDispatch();
   const state = useAppState();
